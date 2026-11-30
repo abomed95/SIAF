@@ -5,17 +5,18 @@
 
 ## 1. Cadre foncier et acteurs
 
-| Acteur | Rôle (d'après les sources) | Statut |
-|---|---|---|
-| **SIAF** | Acquiert, lotit, viabilise et commercialise des parcelles ; logements ; location-attribution | ✅ S2 |
-| **Conservation foncière** (créée par la loi n°177/AN/91) | Immatriculation des immeubles et garantie des droits réels (livres fonciers) | ✅ S12 |
-| **Direction des Domaines et de la Conservation foncière** | Domaine de l'État, expertises, expropriations | 🟡 S12 |
-| **Fonds de l'Habitat** | Cession amiable : levés topographiques, encaissement, demande d'immatriculation (loi n°180/AN/07) | 🟡 S12 |
-| **Notaire** | Actes de vente et de location-vente ; démarches de titre (selon l'annonce SIAF de mai 2025) | 🟡 S4, S9 |
-| **ARULOS** | Logement social, réhabilitation urbaine | ✅ S2 |
-| Ministère de tutelle (Ville / Urbanisme / Habitat) | Politique, attributions par arrêté, RPU (règlements d'urbanisme) | 🟡 S7, S13 |
+| Acteur                                                    | Rôle (d'après les sources)                                                                        | Statut     |
+| --------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ---------- |
+| **SIAF**                                                  | Acquiert, lotit, viabilise et commercialise des parcelles ; logements ; location-attribution      | ✅ S2      |
+| **Conservation foncière** (créée par la loi n°177/AN/91)  | Immatriculation des immeubles et garantie des droits réels (livres fonciers)                      | ✅ S12     |
+| **Direction des Domaines et de la Conservation foncière** | Domaine de l'État, expertises, expropriations                                                     | 🟡 S12     |
+| **Fonds de l'Habitat**                                    | Cession amiable : levés topographiques, encaissement, demande d'immatriculation (loi n°180/AN/07) | 🟡 S12     |
+| **Notaire**                                               | Actes de vente et de location-vente ; démarches de titre (selon l'annonce SIAF de mai 2025)       | 🟡 S4, S9  |
+| **ARULOS**                                                | Logement social, réhabilitation urbaine                                                           | ✅ S2      |
+| Ministère de tutelle (Ville / Urbanisme / Habitat)        | Politique, attributions par arrêté, RPU (règlements d'urbanisme)                                  | 🟡 S7, S13 |
 
 **Hypothèse de parcours d'acquisition d'une parcelle SIAF** (à valider entièrement avec le service commercial) ❓ :
+
 1. Information et dépôt de la demande auprès de la SIAF.
 2. Instruction et éligibilité, puis attribution.
 3. Paiement (comptant ou échéancier) auprès de l'agence comptable ou du recouvrement.
@@ -42,6 +43,7 @@
 - **Djibouti Telecom** est l'opérateur unique 🟡 S16. Les forfaits data sont souvent coûteux : chaque Mo compte.
 
 Conséquences :
+
 - Budget de performance strict : **< 1 Mo** pour l'accueil, idéalement < 500 Ko au premier affichage. Pas de vidéo en lecture automatique.
 - Carte interactive chargée **à la demande** (MapLibre pèse environ 200 Ko gzip, plus les tuiles), avec une **liste accessible** en alternative.
 - Documents PDF : afficher leur poids, proposer une version allégée.

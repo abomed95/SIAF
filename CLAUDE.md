@@ -7,7 +7,7 @@
 
 ## 1. Contexte
 
-- **Client** : SIAF — *Société Immobilière et d'Aménagement Foncier de Djibouti* (établissement public, anciennement SID depuis 1956, renommée SIAF en 2018).
+- **Client** : SIAF — _Société Immobilière et d'Aménagement Foncier de Djibouti_ (établissement public, anciennement SID depuis 1956, renommée SIAF en 2018).
 - **Activité** : aménagement foncier, promotion immobilière, habitat, urbanisme. Offre : **logements** et **parcelles** ; grands lotissements fonciers prévus.
 - **Slogan actuel** : « Acteur Principal de l'Aménagement Foncier et de la Promotion Immobilière ».
 - **Site actuel** : https://siaf2.odoo.com/ (Odoo Website, titre resté en modèle « My Website », logo générique, aucune actualité, aucun contact affiché). Menu actuel : Accueil, Nos projets (Logements, Parcelles), Procédures, Contactez-nous, Aide, Connexion, sélecteur de langue (FR / EN).
@@ -18,6 +18,7 @@
 Construire un site vitrine + portail d'information **au niveau d'un projet à ~1 M USD** : le niveau de finition, de rigueur et de crédibilité d'un grand aménageur public/privé international (type Emaar, Aldar, Masdar City, ROSHN, Al Omrane, HDB Singapour). Ce chiffre est une **barre de qualité**, pas un budget de fonctionnalités gadget.
 
 Le site doit :
+
 1. Inspirer confiance à des citoyens, investisseurs, bailleurs (Banque mondiale, BAD, fonds du Golfe) et partenaires publics.
 2. Rendre l'offre (logements, parcelles) et les **procédures d'acquisition** claires, en quelques clics.
 3. Capter des demandes qualifiées (contact, pré-inscription, demande d'information).
@@ -50,7 +51,7 @@ Propose et justifie, avec limites et risques, deux options :
 
 - **Option A (recommandée par défaut)** : site statique/hybride moderne — **Next.js (App Router) + TypeScript + Tailwind CSS**, contenu en Markdown/MDX ou CMS headless léger, déploiement sur **Cloudflare Pages** ou Vercel. Avantages : performance, SEO, contrôle du design. Risque : l'équipe SIAF doit pouvoir modifier le contenu → prévoir un CMS (ex. Decap, Sanity, Payload) ou une doc claire.
 - **Option B** : rester sur **Odoo Website** (thème personnalisé, snippets, QWeb). Avantages : intégré à l'ERP/CRM Odoo existant. Risque : design et performance plus limités.
-- **Pont possible** : site en Option A, formulaires envoyés vers le **CRM Odoo** via API (*webhook* = appel HTTP automatique envoyé quand un événement se produit).
+- **Pont possible** : site en Option A, formulaires envoyés vers le **CRM Odoo** via API (_webhook_ = appel HTTP automatique envoyé quand un événement se produit).
 
 Ne choisis pas seul : présente la comparaison et ma décision conditionne la suite.
 
@@ -74,6 +75,7 @@ Ne choisis pas seul : présente la comparaison et ma décision conditionne la su
 ```
 
 Fonctions clés (priorité décroissante) :
+
 1. **Hero** institutionnel fort + 3 chemins clairs : « Trouver un logement », « Acquérir une parcelle », « Comprendre la procédure ».
 2. **Parcours procédures interactif** (étapes, checklist de documents, estimation de délais — uniquement avec données validées).
 3. **Carte interactive** (MapLibre GL + tuiles OpenStreetMap ; marqueurs projets, filtres, fiche au clic). Données géographiques en placeholder tant que non fournies.
@@ -94,22 +96,22 @@ Fonctions clés (priorité décroissante) :
 
 ## 8. Langues et accessibilité
 
-- **FR** (langue principale), **EN**, et **AR** avec mise en page **RTL** (*right-to-left*, de droite à gauche) complète. Somali en option ultérieure (préparer l'i18n pour l'ajouter sans refonte).
+- **FR** (langue principale), **EN**, et **AR** avec mise en page **RTL** (_right-to-left_, de droite à gauche) complète. Somali en option ultérieure (préparer l'i18n pour l'ajouter sans refonte).
 - Internationalisation propre (`next-intl` ou équivalent), URL par langue, balises `hreflang`.
 - Traductions : fournis-les en brouillon, signale celles qui exigent une **relecture humaine** (surtout arabe et vocabulaire juridique).
 - **WCAG 2.2 AA** : contrastes, navigation clavier, focus visible, textes alternatifs, formulaires étiquetés, lecteurs d'écran. Teste avec axe/Lighthouse.
 
 ## 9. Qualité technique (critères mesurables)
 
-| Critère | Cible |
-|---|---|
-| Lighthouse (mobile) Performance / Accessibilité / SEO / Bonnes pratiques | ≥ 90 / ≥ 95 / ≥ 95 / ≥ 95 |
-| LCP / CLS / INP | < 2,5 s / < 0,1 / < 200 ms |
-| Poids page d'accueil | < 1 Mo hors vidéo (images AVIF/WebP, `srcset`, chargement différé) |
-| Compatibilité | Mobile d'abord, 360 px minimum ; Chrome, Safari, Firefox, Edge récents |
-| SEO | Métadonnées, Open Graph, sitemap, `robots.txt`, données structurées JSON-LD (Organization, RealEstateListing, BreadcrumbList), URL propres |
-| Sécurité | HTTPS, en-têtes CSP/HSTS/X-Frame, validation serveur, limitation de débit des formulaires, dépendances auditées (`npm audit`) |
-| Vie privée | Pas de traceur sans consentement ; analytics respectueux (Plausible/Umami) |
+| Critère                                                                  | Cible                                                                                                                                      |
+| ------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| Lighthouse (mobile) Performance / Accessibilité / SEO / Bonnes pratiques | ≥ 90 / ≥ 95 / ≥ 95 / ≥ 95                                                                                                                  |
+| LCP / CLS / INP                                                          | < 2,5 s / < 0,1 / < 200 ms                                                                                                                 |
+| Poids page d'accueil                                                     | < 1 Mo hors vidéo (images AVIF/WebP, `srcset`, chargement différé)                                                                         |
+| Compatibilité                                                            | Mobile d'abord, 360 px minimum ; Chrome, Safari, Firefox, Edge récents                                                                     |
+| SEO                                                                      | Métadonnées, Open Graph, sitemap, `robots.txt`, données structurées JSON-LD (Organization, RealEstateListing, BreadcrumbList), URL propres |
+| Sécurité                                                                 | HTTPS, en-têtes CSP/HSTS/X-Frame, validation serveur, limitation de débit des formulaires, dépendances auditées (`npm audit`)              |
+| Vie privée                                                               | Pas de traceur sans consentement ; analytics respectueux (Plausible/Umami)                                                                 |
 
 Pense **faible bande passante** : le site doit rester utilisable sur une connexion mobile lente.
 

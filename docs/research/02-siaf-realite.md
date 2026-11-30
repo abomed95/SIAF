@@ -5,14 +5,14 @@
 
 ## 1. Identité juridique
 
-| Élément | Information | Statut |
-|---|---|---|
-| Création | Loi **n°8/AN/18/8ème L du 25/06/2018** portant création de la SIAF ; la SIAF « remplace la Société Immobilière de Djibouti (SID) » | ✅ S3, S4 (citations de presse) ; texte de loi non lu (PDF en erreur 503) ❓ |
-| Ancêtre | SID créée par l'arrêté n°11/EAP/PL/L du 08/08/1956 | 🟡 S6 (cité dans un arrêté budgétaire de 2004) |
-| Statut | Établissement public à caractère industriel et commercial, personnalité morale, autonomie financière, soumis au contrôle économique et financier de l'État | ✅ S2, S3 |
-| Tutelle (2019) | Ministère délégué auprès du ministère de l'Habitat, de l'Urbanisme et de l'Environnement, chargé du Logement | ✅ S2 |
-| Tutelle (2025) | Le budget 2025 est approuvé par un arrêté suffixé **MVUH**, qui correspondrait au ministère de la Ville, de l'Urbanisme et de l'Habitat | ❓ S7 (à confirmer) |
-| Siège | Djibouti-ville, avec possibilité d'antennes régionales | ✅ S2 art. 3 |
+| Élément        | Information                                                                                                                                                | Statut                                                                       |
+| -------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| Création       | Loi **n°8/AN/18/8ème L du 25/06/2018** portant création de la SIAF ; la SIAF « remplace la Société Immobilière de Djibouti (SID) »                         | ✅ S3, S4 (citations de presse) ; texte de loi non lu (PDF en erreur 503) ❓ |
+| Ancêtre        | SID créée par l'arrêté n°11/EAP/PL/L du 08/08/1956                                                                                                         | 🟡 S6 (cité dans un arrêté budgétaire de 2004)                               |
+| Statut         | Établissement public à caractère industriel et commercial, personnalité morale, autonomie financière, soumis au contrôle économique et financier de l'État | ✅ S2, S3                                                                    |
+| Tutelle (2019) | Ministère délégué auprès du ministère de l'Habitat, de l'Urbanisme et de l'Environnement, chargé du Logement                                               | ✅ S2                                                                        |
+| Tutelle (2025) | Le budget 2025 est approuvé par un arrêté suffixé **MVUH**, qui correspondrait au ministère de la Ville, de l'Urbanisme et de l'Habitat                    | ❓ S7 (à confirmer)                                                          |
+| Siège          | Djibouti-ville, avec possibilité d'antennes régionales                                                                                                     | ✅ S2 art. 3                                                                 |
 
 ## 2. Missions (décret n°2019-010/PR/MDMHUEL, publié le 21/01/2019) ✅ S2
 
@@ -99,13 +99,13 @@
 
 ## 9. Présence en ligne
 
-| Canal | Identifiant | Statut |
-|---|---|---|
-| X (Twitter) | `@SIAF_Djibouti` | 🟡 S9 (existe ; contenu non lu) |
-| Instagram | `@siaf.djibouti` | 🟡 S9 |
-| Facebook / LinkedIn | non trouvés | ❓ |
-| Site | `siaf2.odoo.com` (actuel) ; `siaf.dj` (vide) | ✅ |
-| Logo officiel | **non trouvé** en ligne. Les avatars X et Instagram contiennent peut-être un logo | ❓ À fournir en vectoriel |
+| Canal               | Identifiant                                                                       | Statut                          |
+| ------------------- | --------------------------------------------------------------------------------- | ------------------------------- |
+| X (Twitter)         | `@SIAF_Djibouti`                                                                  | 🟡 S9 (existe ; contenu non lu) |
+| Instagram           | `@siaf.djibouti`                                                                  | 🟡 S9                           |
+| Facebook / LinkedIn | non trouvés                                                                       | ❓                              |
+| Site                | `siaf2.odoo.com` (actuel) ; `siaf.dj` (vide)                                      | ✅                              |
+| Logo officiel       | **non trouvé** en ligne. Les avatars X et Instagram contiennent peut-être un logo | ❓ À fournir en vectoriel       |
 
 ## 10. Budget
 

@@ -1,15 +1,36 @@
-# Crédits (images, polices, données)
+# Crédits (images, polices, données, code)
 
-> Phase 0 : aucun média n'est encore intégré. Ce fichier sera tenu à jour à chaque ajout.
+## Images
 
-| Élément | Auteur / source | Licence | URL | À remplacer par une photo SIAF ? |
-|---|---|---|---|---|
-| _(vide)_ | | | | |
+**Aucune photo n'est utilisée.** Toutes les illustrations sont des **dessins vectoriels originaux** réalisés pour ce site (`src/components/Illustration.tsx` : lac salé, golfe, ville), libres de droits, quelques Ko chacun.
 
-## Polices envisagées (toutes sous licence SIL Open Font License 1.1, auto-hébergeables)
-- Readex Pro (latin + arabe)
-- IBM Plex Sans / IBM Plex Sans Arabic
-- Noto Serif / Noto Naskh Arabic / Noto Sans / Noto Sans Arabic
+### À remplacer par de vraies photos de la SIAF (priorité)
 
-## Cartographie (prévue)
-- Fonds de carte © contributeurs OpenStreetMap (ODbL). L'attribution doit rester visible sur la carte.
+| Emplacement                               | Photo attendue                                                 |
+| ----------------------------------------- | -------------------------------------------------------------- |
+| Fiche **Nagad** — galerie (3 photos)      | Vue aérienne du lotissement, voirie/viabilisation, équipements |
+| Fiche **Corniche du Héron** — galerie (2) | Vue du site côtier, perspective d'architecte si disponible     |
+| Fiches projets à remplir — galeries       | Photos des programmes réels                                    |
+| Toutes les fiches — **plan de masse**     | Plan officiel (image ou PDF)                                   |
+| Page **Contact** — plan d'accès           | Carte ou photo du siège                                        |
+| Page d'accueil — hero (optionnel)         | Photo aérienne d'un projet SIAF, avec droits d'usage écrits    |
+
+Format conseillé : JPEG/PNG haute définition ; le site les convertira en AVIF/WebP. Fournir les **droits d'usage** et le nom du photographe.
+
+## Logo
+
+Le « SIAF » affiché est un **wordmark provisoire non officiel** (`src/components/Wordmark.tsx`), à remplacer par le logo officiel vectoriel.
+
+## Polices (SIL Open Font License 1.1, auto-hébergées via @fontsource)
+
+- **Readex Pro** — Thomas Jockin, Nadine Chahine, Bonnie Shaver-Troup (latin + arabe)
+- **IBM Plex Sans** et **IBM Plex Sans Arabic** — IBM Corp.
+
+## Cartographie
+
+- Fonds de carte © contributeurs **OpenStreetMap** (licence ODbL) — attribution affichée sur la carte.
+- Moteur cartographique **MapLibre GL JS** (licence BSD-3-Clause).
+
+## Contenus textuels
+
+Faits publics issus des sources listées dans `docs/research/sources.md` (Journal officiel de Djibouti, La Nation, etc.), reformulés.
