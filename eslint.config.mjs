@@ -7,6 +7,7 @@ const config = [
   {
     ignores: [
       "public/vendor/**",
+      "docs/presentation/**",
       ".next/**",
       "node_modules/**",
       "playwright-report/**",
