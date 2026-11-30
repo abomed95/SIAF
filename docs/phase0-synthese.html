@@ -1,0 +1,294 @@
+<title>SIAF Synthèse Phase 0</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600;700&family=Readex+Pro:wght@400;600&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Sans+Arabic:wght@400;600&family=Noto+Serif:wght@600&family=Noto+Naskh+Arabic:wght@600&family=Noto+Sans:wght@400&family=Noto+Sans+Arabic:wght@400&display=swap" rel="stylesheet">
+<style>
+/* VOICE work : note de décision pour un client public et ses partenaires
+   IDEA un bulletin d'étude d'aménageur : constats chiffrés, options, feu vert attendu
+   PICTURE la frise des 6 phases avec la barrière « validation » ; plus bas, les deux pistes DA rendues en vrai
+   COLOUR blanc, encre #14161a, teal profond #0b5d63 dominant, ocre #a8471f pour ce qui attend une décision
+   TYPE Libre Caslon Text (titres) + Inter (texte)
+   LAYOUT titre et demande en haut, frise pleine largeur dessous ; sur mobile la frise passe en vertical */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e8eef0);--mute:light-dark(#4f5a61,#a9b6bc);--rule:light-dark(#d9dfe2,#25343a);--teal:light-dark(#0b5d63,#5fc2c4);--tealbg:light-dark(#e6f1f1,#12292b);--ocre:light-dark(#a8471f,#ee9a74);--ocrebg:light-dark(#fbeee7,#2c1a12);--panel:light-dark(#f6f8f8,#121c1f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2{font-family:"Libre Caslon Text",Georgia,serif;font-weight:700;letter-spacing:-.02em;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,4.6vw,50px);max-width:20ch}
+h2{font-size:clamp(24px,2.8vw,32px);margin-bottom:14px;max-width:32ch}
+h3{font-size:17px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+.mute{color:var(--mute)}
+.small{font-size:14px}
+.note{display:inline-block;font-size:14px;color:var(--mute);border:1px solid var(--rule);border-radius:6px;padding:4px 10px;margin-bottom:18px}
+.ask{font-size:19px;max-width:62ch;margin-top:16px}
+.ask strong{color:var(--ocre)}
+.top{border-bottom:1px solid var(--rule)}
+/* frise */
+.phases{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:34px;position:relative}
+.ph{position:relative;padding:62px 12px 0 0}
+.ph::before{content:"";position:absolute;top:22px;left:0;right:0;height:6px;background:var(--rule)}
+.ph.done::before{background:var(--teal)}
+.ph .dot{position:absolute;top:12px;left:0;width:26px;height:26px;border-radius:50%;background:var(--bg);border:5px solid var(--rule)}
+.ph.done .dot{border-color:var(--teal);background:var(--teal)}
+.ph .n{font-weight:700;font-size:14px;color:var(--mute)}
+.ph.done .n{color:var(--teal)}
+.ph b{display:block;font-size:16px;line-height:1.3;margin:2px 0 4px}
+.ph span{font-size:14px;color:var(--mute);display:block;line-height:1.4}
+.gate{position:absolute;top:0;left:calc(100%/6 - 14px);width:28px;height:50px;border-left:3px dashed var(--ocre)}
+.gate i{position:absolute;top:-4px;left:8px;white-space:nowrap;font-style:normal;font-size:13px;font-weight:600;color:var(--ocre);background:var(--bg);padding:0 4px}
+/* constats */
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:0;border-top:1px solid var(--rule);margin-top:8px}
+.fact{padding:16px 18px 16px 0;border-bottom:1px solid var(--rule)}
+.fact .big{font-family:"Libre Caslon Text",Georgia,serif;font-size:clamp(30px,3.4vw,40px);line-height:1.1;color:var(--teal);white-space:nowrap}
+.fact .big.warn{color:var(--ocre)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+.bars{margin-top:6px}
+.bar{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) auto;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.bar .t{height:16px;background:var(--panel);border-radius:2px;overflow:hidden}
+.bar .t div{height:100%;background:var(--teal)}
+.bar.derived .t div{background:repeating-linear-gradient(135deg,var(--mute) 0 3px,transparent 3px 7px)}
+.bar .v{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right;min-width:6.5em}
+ol.list,ul.list{margin:0;padding-left:20px}
+ol.list li,ul.list li{margin-bottom:8px;max-width:68ch}
+/* tables */
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--rule)}
+th{font-weight:600;border-bottom:2px solid var(--ink)}
+td.ok{color:var(--teal)}td.ko{color:var(--ocre)}
+.reco{background:var(--tealbg);border-left:4px solid var(--teal);padding:16px 18px;margin-top:20px;border-radius:0 6px 6px 0}
+.reco p:last-child{margin:0}
+.risk{background:var(--ocrebg);border-left:4px solid var(--ocre);padding:14px 18px;margin-top:14px;border-radius:0 6px 6px 0}
+/* pistes DA */
+.pistes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:10px}
+.mock{border:1px solid var(--rule);border-radius:10px;overflow:hidden}
+.hero{padding:22px 20px 20px;min-height:250px;display:flex;flex-direction:column;justify-content:space-between;gap:14px}
+.p1 .hero{background:#F7F5F0;color:#1E2428}
+.p2 .hero{background:#0B3A5B;color:#F4F1EA}
+.hero .nav{display:flex;justify-content:space-between;font-size:13px;opacity:.85;gap:8px;flex-wrap:wrap}
+.hero .wm{font-weight:700;letter-spacing:.02em}
+.hero .h{font-size:clamp(22px,2.4vw,28px);line-height:1.15;margin:0}
+.p1 .h{font-family:"Readex Pro",sans-serif;font-weight:600}
+.p2 .h{font-family:"Noto Serif",Georgia,serif;font-weight:600}
+.hero .ar{font-size:20px;direction:rtl;text-align:right}
+.p1 .ar{font-family:"IBM Plex Sans Arabic",sans-serif}
+.p2 .ar{font-family:"Noto Naskh Arabic",serif}
+.ctas{display:flex;gap:8px;flex-wrap:wrap}
+.btn{font-size:13px;padding:8px 12px;border-radius:6px;font-weight:600}
+.p1 .btn{background:#0E6B70;color:#fff;font-family:"IBM Plex Sans",sans-serif}
+.p1 .btn.o{background:transparent;color:#0E6B70;border:1.5px solid #0E6B70}
+.p2 .btn{background:#A8471F;color:#fff;font-family:"Noto Sans",sans-serif}
+.p2 .btn.o{background:transparent;color:#F4F1EA;border:1.5px solid #C9D3D9}
+.sw{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.sw div{height:46px}
+.meta{padding:14px 18px;background:var(--bg)}
+.meta table{font-size:14px}
+.meta td,.meta th{padding:6px 8px 6px 0}
+.chip{display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:-1px;margin-right:6px;border:1px solid var(--rule)}
+/* décisions */
+.dec{counter-reset:d;display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:14px;margin-top:8px}
+.dec div{border:1px solid var(--rule);border-top:4px solid var(--ocre);border-radius:6px;padding:14px 16px;background:var(--panel)}
+.dec b{display:block;margin-bottom:4px}
+footer{border-top:1px solid var(--rule);font-size:14px;color:var(--mute)}
+a{color:var(--teal)}
+@media(max-width:820px){.two,.pistes{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){
+.phases{grid-template-columns:minmax(0,1fr);margin-top:24px}
+.ph{padding:0 0 18px 42px}
+.ph::before{top:0;bottom:0;left:10px;right:auto;width:6px;height:auto}
+.ph .dot{top:2px;left:0}
+.gate{top:calc(100%/6 - 8px);left:0;width:100%;height:0;border-left:0;border-top:3px dashed var(--ocre)}
+.gate i{top:-10px;left:auto;right:0}
+.ph:nth-child(2){padding-top:14px}
+}
+@media(max-width:600px){table{font-size:13px}th,td{padding:7px 6px 7px 0}.bar{grid-template-columns:minmax(0,8em) minmax(0,1fr) auto;font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);font-weight:600;color:var(--mute);flex:none}}
+</style>
+
+<header class="band top">
+<div class="wrap">
+<span class="note">Document de travail AMD Digital · 30 novembre 2026 · non officiel, en attente de validation SIAF</span>
+<h1>Refonte du site de la SIAF : la recherche est terminée, quatre décisions débloquent la suite</h1>
+<p class="ask">Le site actuel n'est pas crédible, mais la SIAF a un contenu solide qui n'est simplement pas en ligne. Nous recommandons un site <strong>Next.js relié à Odoo</strong> et attendons votre choix sur <strong>l'architecture, la direction artistique, le domaine et les pages optionnelles</strong>, ainsi que les contenus officiels sur les procédures.</p>
+<div class="phases" aria-label="Avancement du projet par phase">
+<div class="gate" aria-hidden="true"><i>Validation requise</i></div>
+<div class="ph done"><span class="dot"></span><span class="n">Phase 0 · fait</span><b>Recherche et synthèse</b><span>Audit, sources officielles, benchmark, options</span></div>
+<div class="ph"><span class="dot"></span><span class="n">Phase 1</span><b>Fondations</b><span>Outillage, design system, i18n FR/EN/AR</span></div>
+<div class="ph"><span class="dot"></span><span class="n">Phase 2</span><b>Pages et composants</b><span>Accueil, projets, procédures, carte, contact</span></div>
+<div class="ph"><span class="dot"></span><span class="n">Phase 3</span><b>Contenu</b><span>Textes SIAF, photos réelles, traductions relues</span></div>
+<div class="ph"><span class="dot"></span><span class="n">Phase 4</span><b>Qualité</b><span>Accessibilité, performance, SEO, sécurité, tests</span></div>
+<div class="ph"><span class="dot"></span><span class="n">Phase 5</span><b>Mise en ligne</b><span>Domaine, redirections, guide d'exploitation</span></div>
+</div>
+</div>
+</header>
+
+<section class="band">
+<div class="wrap">
+<h2>Le site actuel est un modèle Odoo, mais la matière existe</h2>
+<div class="facts">
+<div class="fact"><div class="big warn">« My Website »</div><p class="small mute">dans tous les titres et aperçus de partage ; téléphone d'en-tête fictif (+1 650 555…) ; menus Projets et Procédures vides.</p></div>
+<div class="fact"><div class="big">6 000+</div><p class="small mute">ménages devenus propriétaires depuis 1956 (SID puis SIAF), selon La Nation, mai 2023. À actualiser.</p></div>
+<div class="fact"><div class="big">100 ha</div><p class="small mute">pour le lotissement Nagad à Balbala Sud : 1 391 parcelles individuelles, environ 18 000 habitants à terme.</p></div>
+<div class="fact"><div class="big warn">0</div><p class="small mute">source officielle récente décrivant la procédure d'acquisition (pièces, frais, délais). C'est le besoin n°1 des citoyens.</p></div>
+</div>
+<div class="two" style="margin-top:28px">
+<div>
+<h3>Ce que l'on sait de façon vérifiée</h3>
+<ul class="list">
+<li>Statut : établissement public industriel et commercial créé par la loi 8/AN/18 du 25/06/2018, qui remplace la SID.</li>
+<li>Organisation : décret 2019-010. Conseil d'administration de 9 membres, 4 directions (administration et finances, patrimoine, aménagement foncier, production).</li>
+<li>Offre : parcelles individuelles, promoteurs, commerciales, équipements publics ; logements ; matériaux via SIAF-MIX.</li>
+<li>Projet d'image : la Corniche du Héron, 70 ha, au stade d'étude en 2023.</li>
+<li>Le domaine <code>siaf.dj</code> répond, mais affiche une liste de répertoire vide.</li>
+</ul>
+</div>
+<div>
+<h3>Nagad : répartition des 100 ha</h3>
+<div class="bars" id="nagad"></div>
+<p class="small mute" style="margin-top:8px">Les parcelles individuelles n'occupent que 45 % du site. Le reste correspond à la voirie, aux équipements (5 mosquées, 3 établissements scolaires, centre de santé…) et aux espaces verts. Ligne hachurée : valeur déduite par différence.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band" style="background:var(--panel)">
+<div class="wrap two">
+<div>
+<h2>Positionnement : un aménageur public fiable, pas un promoteur de luxe</h2>
+<p>La crédibilité « grand aménageur » viendra de la rigueur : statuts officiels, chiffres datés, procédures claires, documents téléchargeables, et une esthétique sobre. Le parcours citoyen reste léger, et les bailleurs ont leurs propres pages.</p>
+<p class="mute small">Contexte : 65 % d'internautes (DataReportal 2025), accès surtout mobile, data chère. Le français et l'arabe sont officiels, le somali est la langue la plus parlée. Le paiement se fait surtout en espèces, donc pas de paiement en ligne en V1.</p>
+</div>
+<div>
+<h3>Ce que le benchmark nous apprend (7 sites lus)</h3>
+<ol class="list">
+<li><b>Entrée par besoin</b> (HDB, Grand Paris Aménagement) : logement, parcelle, procédure, investir.</li>
+<li><b>Éligibilité par profil</b> (HDB) : « Suis-je éligible ? » en questions oui/non.</li>
+<li><b>Statuts de lots identiques partout</b> (Al Omrane, ROSHN) : Disponible, Réservé, Attribué, Bientôt, En étude.</li>
+<li><b>Liste par défaut, carte à la demande</b> (Al Omrane), plus léger sur mobile.</li>
+<li><b>Téléphone et WhatsApp sur chaque fiche</b>, et un encart anti-fraude « canaux officiels ».</li>
+</ol>
+<p class="small mute">À éviter : vidéos en fond de page, compteurs animés, filtres à 8 critères, ton commercial pressant.</p>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<h2>Architecture : nous recommandons l'option A, reliée au CRM Odoo</h2>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>Critère</th><th>A · Next.js + TypeScript + Tailwind</th><th>B · Odoo Website personnalisé</th></tr></thead>
+<tbody>
+<tr><td data-l="Critère">Performance mobile, faible débit</td><td data-l="Option A" class="ok">Excellente : pages pré-générées, images AVIF</td><td data-l="Option B" class="ko">Code Odoo lourd, peu maîtrisable</td></tr>
+<tr><td data-l="Critère">Design premium et arabe (RTL)</td><td data-l="Option A" class="ok">Contrôle total</td><td data-l="Option B" class="ko">Possible, mais coûteux et fragile aux mises à jour</td></tr>
+<tr><td data-l="Critère">Langues FR / EN / AR, somali plus tard</td><td data-l="Option A" class="ok">next-intl, URL par langue</td><td data-l="Option B" class="ok">Natif</td></tr>
+<tr><td data-l="Critère">Édition par l'équipe SIAF</td><td data-l="Option A" class="ko">Nécessite un CMS et une formation</td><td data-l="Option B" class="ok">Éditeur visuel déjà connu</td></tr>
+<tr><td data-l="Critère">Lien avec le CRM</td><td data-l="Option A">Formulaires → API Odoo, ou alias e-mail du CRM</td><td data-l="Option B" class="ok">Natif</td></tr>
+<tr><td data-l="Critère">Coût d'hébergement</td><td data-l="Option A" class="ok">Très faible (Cloudflare ou Vercel)</td><td data-l="Option B">Abonnement Odoo existant</td></tr>
+</tbody>
+</table>
+</div>
+<div class="reco"><p><b>Recommandation.</b> Option A, avec un CMS stocké dans le dépôt (Keystatic ou Decap : gratuits, sans base de données, interface web d'édition), et des formulaires protégés (Turnstile, champ piège, limitation de débit) qui alimentent le CRM Odoo.</p></div>
+<div class="risk small"><p><b>Limites et risques.</b> Sans formation, l'équipe SIAF ne mettra pas le site à jour. L'API externe d'Odoo pourrait exiger la formule « Custom » (à vérifier) ; sinon, on passe par l'alias e-mail. Les données des formulaires transitent par un hébergeur étranger, et ce point est à valider avec la SIAF. L'option B reste pertinente si la SIAF ne peut compter sur aucune maintenance externe.</p></div>
+</div>
+</section>
+
+<section class="band" style="background:var(--panel)">
+<div class="wrap">
+<h2>Deux pistes de direction artistique, inspirées de la géographie de Djibouti</h2>
+<p class="mute">Aperçus réels des polices et couleurs. Les contrastes du texte ont été mesurés et respectent le niveau WCAG AA (au moins 4,5:1). Le nom « SIAF » sert d'emplacement : ce n'est pas un logo.</p>
+<div class="pistes">
+<div class="mock p1">
+<div class="hero">
+<div class="nav"><span class="wm">SIAF</span><span>Projets · Procédures · Contact · FR | EN | ع</span></div>
+<div><p class="h">Des terrains viabilisés et des logements, avec des règles claires.</p><p class="ar">أبجد هوز حطي كلمن</p></div>
+<div class="ctas"><span class="btn">Acquérir une parcelle</span><span class="btn o">Comprendre la procédure</span></div>
+</div>
+<div class="sw" aria-hidden="true"><div style="background:#F7F5F0"></div><div style="background:#1E2428"></div><div style="background:#0E6B70"></div><div style="background:#B08A4A"></div><div style="background:#5B6670"></div></div>
+<div class="meta">
+<h3>Piste 1 · Sel &amp; Lagon</h3>
+<p class="small mute">Lac Assal, sel, eau turquoise, lumière du matin. Style moderne, ouvert et accessible.</p>
+<table><tbody>
+<tr><td><span class="chip" style="background:#0E6B70"></span>Lagon sur sel</td><td class="ok">5,7:1</td></tr>
+<tr><td><span class="chip" style="background:#1E2428"></span>Basalte sur sel</td><td class="ok">14,4:1</td></tr>
+<tr><td><span class="chip" style="background:#B08A4A"></span>Sable sur sel</td><td class="ko">2,9:1, décoratif seulement</td></tr>
+<tr><td>Polices</td><td>Readex Pro · IBM Plex Sans (+ Arabic)</td></tr>
+</tbody></table>
+<p class="small" style="margin-top:8px"><b>Risque :</b> une impression « tourisme » si les photos ne montrent pas le terrain.</p>
+</div>
+</div>
+<div class="mock p2">
+<div class="hero">
+<div class="nav"><span class="wm">SIAF</span><span>Projets · Procédures · Contact · FR | EN | ع</span></div>
+<div><p class="h">Des terrains viabilisés et des logements, avec des règles claires.</p><p class="ar">أبجد هوز حطي كلمن</p></div>
+<div class="ctas"><span class="btn">Acquérir une parcelle</span><span class="btn o">Comprendre la procédure</span></div>
+</div>
+<div class="sw" aria-hidden="true"><div style="background:#0B3A5B"></div><div style="background:#121619"></div><div style="background:#A8471F"></div><div style="background:#F4F1EA"></div><div style="background:#C9D3D9"></div></div>
+<div class="meta">
+<h3>Piste 2 · Basalte &amp; Golfe</h3>
+<p class="small mute">Coulées de basalte, golfe de Tadjourah, ocre des falaises. Style sérieux, pérenne et éditorial.</p>
+<table><tbody>
+<tr><td><span class="chip" style="background:#F4F1EA"></span>Sel sur golfe</td><td class="ok">11,9:1 (blanc pur)</td></tr>
+<tr><td><span class="chip" style="background:#A8471F"></span>Blanc sur ocre</td><td class="ok">5,9:1</td></tr>
+<tr><td><span class="chip" style="background:#0B3A5B"></span>Golfe sur sel</td><td class="ok">10,5:1</td></tr>
+<tr><td>Polices</td><td>Noto Serif + Naskh Arabic · Noto Sans</td></tr>
+</tbody></table>
+<p class="small" style="margin-top:8px"><b>Risque :</b> un style plus austère ; l'arabe Naskh demande une relecture typographique.</p>
+</div>
+</div>
+</div>
+<p class="small mute" style="margin-top:12px">Toutes ces polices sont sous licence libre (OFL) et seront hébergées sur le site lui-même, sans appel à Google Fonts en production.</p>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<h2>Ce que nous attendons pour lancer la Phase 1</h2>
+<div class="dec">
+<div><b>1. Architecture</b>Option A ou B ? Si A : Keystatic/Decap, ou Payload ?</div>
+<div><b>2. Direction artistique</b>Piste 1, piste 2, ou un mélange des deux ?</div>
+<div><b>3. Domaine</b><code>siaf.dj</code> est-il confirmé, et qui détient l'accès au DNS ?</div>
+<div><b>4. Pages optionnelles</b>Marchés publics, SIAF-MIX, bouton WhatsApp : oui ou non ?</div>
+</div>
+<h3 style="margin-top:28px">Contenus bloquants à obtenir de la SIAF (priorité P0)</h3>
+<div class="two">
+<ul class="list">
+<li>Logo officiel au format vectoriel (aucun trouvé en ligne).</li>
+<li>Coordonnées exactes : adresse, téléphone au format +253, e-mail, horaires.</li>
+<li>Liste des projets en commercialisation, avec localisation, lots, statut, plans et photos réelles.</li>
+</ul>
+<ul class="list">
+<li>Procédures officielles pour une parcelle et pour un logement : étapes, pièces, frais, délais, acteurs.</li>
+<li>Conditions d'éligibilité officielles (celles de la presse de 2022 ne suffisent pas).</li>
+<li>Mentions légales, destinataires des formulaires, durée de conservation des données.</li>
+</ul>
+</div>
+<p class="small mute" style="margin-top:6px">La liste complète des 30 éléments figure dans <code>docs/CONTENU_A_FOURNIR.md</code> du dépôt.</p>
+</div>
+</section>
+
+<footer class="band">
+<div class="wrap">
+<p><b>Limites de cette recherche.</b> Le texte de la loi de 2018 n'a pas pu être téléchargé (contenu connu par le décret et la presse). Les comptes X et Instagram de la SIAF n'ont pas été lus directement. Le budget 2025 vient d'un extrait seulement et n'est pas publié ici. Aldar, Konza et Tatu City ont bloqué la lecture automatique.</p>
+<p>Sources principales : <a href="https://www.journalofficiel.dj/texte-juridique/decret-n2019-010-pr-mdmhuel-portant-organisation-et-fonctionnement-de-la-societe-immobiliere-et-damenagement-foncier-siaf/">décret 2019-010 (Journal officiel)</a> · <a href="https://www.lanation.dj/la-siaf-66-ans-au-service-de-lhabitat/">La Nation, 11/05/2023</a> · <a href="https://www.lanation.dj/politique-du-logement-la-location-vente-immobiliere-une-aubaine-pour-devenir-proprietaire/">La Nation, 25/08/2022</a> · <a href="https://datareportal.com/reports/digital-2025-djibouti">DataReportal 2025</a> · <a href="https://axl.cefan.ulaval.ca/afrique/djibouti.htm">CEFAN, Université Laval</a> · <a href="https://faolex.fao.org/docs/pdf/dji7402.pdf">loi foncière 177/AN/91</a>. Toutes les sources, avec la mention « vérifié » ou « hypothèse », sont dans <code>docs/research/sources.md</code>.</p>
+<p>Préparé par AMD Digital pour la SIAF. Ce document n'est pas une communication officielle de la SIAF.</p>
+</div>
+</footer>
+
+<script>
+{
+const total=1000000;
+const rows=[
+{l:"Parcelles individuelles",v:451000,d:false},
+{l:"Parcelles commerciales",v:162000,d:false},
+{l:"Habitat collectif",v:35677,d:false}
+];
+const known=rows.reduce((s,r)=>s+r.v,0);
+rows.push({l:"Voirie, équipements, espaces verts",v:total-known,d:true});
+const fmt=n=>new Intl.NumberFormat("fr-FR").format(n);
+const el=document.getElementById("nagad");
+if(el){el.innerHTML=rows.map(r=>{const pct=r.v/total*100;return '<div class="bar'+(r.d?' derived':'')+'"><span>'+r.l+'</span><div class="t"><div style="width:'+pct.toFixed(1)+'%"></div></div><span class="v">'+Math.round(pct)+' % · '+fmt(Math.round(r.v/1e4*10)/10)+' ha</span></div>'}).join("");}
+}
+</script>
