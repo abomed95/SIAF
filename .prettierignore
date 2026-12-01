@@ -6,3 +6,6 @@ test-results
 docs/phase0-synthese.html
 docs/lighthouse
 docs/presentation
+*.bat
+*.command
+*.sh

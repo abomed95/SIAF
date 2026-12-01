@@ -11,6 +11,8 @@ Site vitrine et portail d'information de la **Société Immobilière et d'Aména
 
 ## 1. Lancer en local
 
+**Démonstration en un clic** : `demarrer-demo.bat` (Windows, double-clic) ou `demarrer-demo.command` (Mac, clic droit → Ouvrir). Le script vérifie Node.js et Git, télécharge le projet, l'installe, le lance et ouvre http://localhost:3000.
+
 Prérequis : Node.js ≥ 20.9.
 
 ```bash
