@@ -52,12 +52,6 @@ test("parcours procédure : onglets et progression", async ({ page }) => {
   await expect(page.getByText("1 sur 5 étapes consultées")).toBeVisible();
 });
 
-test("redirection de l'ancienne URL Odoo /contactus", async ({ request }) => {
-  const res = await request.get("/contactus", { maxRedirects: 0 });
-  expect(res.status()).toBe(308);
-  expect(res.headers()["location"]).toBe("/contact");
-});
-
 test("SEO : sitemap, robots, RSS, hreflang", async ({ page, request }) => {
   expect((await request.get("/sitemap.xml")).status()).toBe(200);
   expect(await (await request.get("/robots.txt")).text()).toContain("Sitemap");

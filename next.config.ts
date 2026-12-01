@@ -47,16 +47,6 @@ const nextConfig: NextConfig = {
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
   },
-  async redirects() {
-    // Plan de redirection depuis les anciennes URL Odoo (si le domaine pointe ici).
-    return [
-      { source: "/contactus", destination: "/contact", permanent: true },
-      { source: "/helpdesk", destination: "/faq", permanent: true },
-      { source: "/helpdesk/:path*", destination: "/faq", permanent: true },
-      { source: "/en/contactus", destination: "/en/contact", permanent: true },
-      { source: "/en/helpdesk/:path*", destination: "/en/faq", permanent: true },
-    ];
-  },
 };
 
 export default withNextIntl(nextConfig);

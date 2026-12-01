@@ -25,13 +25,13 @@ Réserves :
 
 ## Tests automatisés — Playwright
 
-`npm run test:e2e` : **50 tests, 50 réussis** (25 scénarios × desktop Chrome + mobile Pixel 7).
+`npm run test:e2e` : **48 tests, 48 réussis** (24 scénarios × desktop Chrome + mobile Pixel 7).
 
 - Navigation, langue FR / AR (RTL vérifié `dir="rtl"`), changement de langue en conservant la page
 - Marqueurs « À remplir » présents sur les données manquantes
 - Filtres de projets, parcours de procédure (onglets, progression)
 - Formulaire : refus d'un envoi incomplet (validation serveur), envoi valide avec numéro de suivi, préremplissage depuis une fiche projet
-- Redirection `/contactus` → `/contact` (308), sitemap, robots, RSS, `hreflang`
+- Sitemap, robots, RSS, `hreflang`
 - En-têtes de sécurité (CSP, X-Frame-Options, nosniff, pas de `X-Powered-By`)
 - **Accessibilité axe-core WCAG 2.0/2.1/2.2 A et AA** sur 13 pages : 0 violation grave ou critique
 

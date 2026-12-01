@@ -5,7 +5,7 @@ Site vitrine et portail d'information de la **Société Immobilière et d'Aména
 > **Version de démonstration.** Toute information non fournie par la SIAF s'affiche avec le marqueur **`[À remplir]`** (encadré ocre en pointillés). Aucun fait n'est inventé : les contenus publiés proviennent de sources citées (`docs/research/sources.md`).
 
 - **Pile technique** : Next.js 16 (App Router) · TypeScript · Tailwind CSS 4 · next-intl (FR / EN / AR en RTL) · MapLibre GL + OpenStreetMap · zod
-- **Qualité mesurée** : Lighthouse mobile 99–100 sur les 4 catégories, LCP 0,9 s, pages < 450 Ko, 50 tests Playwright (dont audit d'accessibilité axe WCAG 2.2 AA) — voir `docs/QUALITE.md`
+- **Qualité mesurée** : Lighthouse mobile 99–100 sur les 4 catégories, LCP 0,9 s, pages < 450 Ko, 48 tests Playwright (dont audit d'accessibilité axe WCAG 2.2 AA) — voir `docs/QUALITE.md`
 
 ---
 
@@ -113,7 +113,7 @@ Avant la mise en ligne officielle :
 - [ ] Relecture humaine des traductions (`docs/TRADUCTIONS.md`)
 - [ ] Logo officiel intégré (`src/components/Wordmark.tsx` à remplacer)
 - [ ] Fournisseur de tuiles cartographiques de production (voir §7)
-- [ ] Domaine et redirections (`docs/REDIRECTIONS.md`)
+- [ ] Domaine (`siaf.dj` : confirmer qui détient l'accès DNS)
 - [ ] Retirer le bandeau « Version de démonstration » (`src/app/[locale]/layout.tsx`)
 
 ## 6. Sauvegarder et restaurer
@@ -146,7 +146,7 @@ src/
   lib/                 SEO, validation, anti-spam, pont Odoo, recherche
   proxy.ts             routage des langues (Next.js 16)
 tests/e2e/             tests Playwright
-docs/                  recherche, sources, contenus à fournir, qualité, redirections
+docs/                  recherche, sources, contenus à fournir, qualité, présentation
 ```
 
 Page **`/design`** : système de design (couleurs et contrastes mesurés, typographies, composants).

@@ -293,7 +293,7 @@ const shadow = () => ({ type: "outer", blur: 10, offset: 3, angle: 90, color: "0
   const q = [
     ["0,9 s", "affichage du contenu principal", "cible < 2,5 s"],
     ["321 Ko", "poids de la page d'accueil", "cible < 1 Mo"],
-    ["50 / 50", "tests automatisés réussis", "ordinateur et mobile"],
+    ["48 / 48", "tests automatisés réussis", "ordinateur et mobile"],
     ["0", "vulnérabilité dans les dépendances", "audit npm"],
   ];
   q.forEach(([v, l, c], i) => {

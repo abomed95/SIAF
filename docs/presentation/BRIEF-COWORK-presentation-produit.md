@@ -164,7 +164,7 @@ URL des sources :
 | Score Lighthouse mobile (Google) | Performance 99, Accessibilité 100, Bonnes pratiques 96 à 100, Référencement 100 |
 | Affichage du contenu principal | 0,9 seconde (cible : moins de 2,5 s) |
 | Poids de la page d'accueil | 321 Ko (cible : moins de 1 Mo) |
-| Tests automatisés | 50 sur 50 réussis, sur ordinateur et mobile |
+| Tests automatisés | 48 sur 48 réussis, sur ordinateur et mobile |
 | Accessibilité | Norme WCAG 2.2 AA, audit automatisé sur 13 pages : aucune violation grave |
 | Sécurité | En-têtes de sécurité, protection anti-robots du formulaire, 0 vulnérabilité connue dans les dépendances |
 
