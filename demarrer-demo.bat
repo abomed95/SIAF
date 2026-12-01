@@ -46,8 +46,18 @@ echo [3/4] Preparation du site ^(moins d'une minute^)...
 call npm run build
 if errorlevel 1 ( echo [ERREUR] Preparation impossible. & pause & exit /b 1 )
 
-echo [4/4] Lancement : le navigateur va s'ouvrir sur http://localhost:3000
+rem Port dedie a la demo SIAF (le port 3000 peut etre pris par une autre application)
+set PORT=3210
+:cherche_port
+netstat -ano | findstr /R /C:":%PORT% .*LISTENING" >nul
+if not errorlevel 1 (
+  echo Le port %PORT% est deja utilise, essai du suivant...
+  set /a PORT=%PORT%+1
+  goto cherche_port
+)
+
+echo [4/4] Lancement : le navigateur va s'ouvrir sur http://localhost:%PORT%
 echo Pour arreter la demo, fermez cette fenetre.
-start "" cmd /c "timeout /t 6 >nul & start http://localhost:3000"
-call npm start
+start "" cmd /c "timeout /t 6 >nul & start http://localhost:%PORT%"
+call npx next start -p %PORT%
 pause

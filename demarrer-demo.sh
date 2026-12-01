@@ -25,6 +25,12 @@ npm ci
 echo "[3/4] Préparation du site (moins d'une minute)..."
 npm run build
 
-echo "[4/4] Lancement : le navigateur va s'ouvrir sur http://localhost:3000 (Ctrl+C pour arrêter)"
-( sleep 6; (open http://localhost:3000 || xdg-open http://localhost:3000) >/dev/null 2>&1 ) &
-npm start
+# Port dédié à la démo SIAF (le port 3000 peut être pris par une autre application)
+PORT=3210
+port_occupe() { (echo > "/dev/tcp/127.0.0.1/$1") >/dev/null 2>&1; }
+while port_occupe "$PORT"; do echo "Le port $PORT est déjà utilisé, essai du suivant..."; PORT=$((PORT+1)); done
+
+URL="http://localhost:$PORT"
+echo "[4/4] Lancement : le navigateur va s'ouvrir sur $URL (Ctrl+C pour arrêter)"
+( sleep 6; (open "$URL" || xdg-open "$URL") >/dev/null 2>&1 ) &
+npx next start -p "$PORT"
