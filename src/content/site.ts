@@ -47,8 +47,8 @@ export const site = {
     "The leading public player in land development and real estate",
     "الفاعل الرئيسي في تهيئة الأراضي والترقية العقارية",
   ),
-  /** Logo officiel : non fourni. Le site affiche une proposition de logo (public/logo/), non officielle. */
-  officialLogo: null as Maybe<string>,
+  /** Logo officiel vectorisé depuis l'image de profil Instagram (public/logo/) : à valider par la SIAF. */
+  officialLogo: "/logo/siaf-logo.svg" as Maybe<string>,
   contact: {
     // Siège : Cité Einguella (page Facebook de la SIAF, via recherche web ; même adresse que
     // l'ancienne SID dans l'annuaire de la CCD). À confirmer par la SIAF.

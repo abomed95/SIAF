@@ -19,7 +19,7 @@ export function NavLink({
     <Link
       href={href}
       aria-current={active ? "page" : undefined}
-      className={`${className} ${active ? "text-lagon underline decoration-2 underline-offset-[10px]" : ""}`}
+      className={`${className} ${active ? "text-bleu underline decoration-2 underline-offset-[10px]" : ""}`}
     >
       {children}
     </Link>

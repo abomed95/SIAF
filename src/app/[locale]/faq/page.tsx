@@ -63,7 +63,7 @@ export default async function FaqPage({ params }: Props) {
                           {tl(f.q, locale)}
                           <span
                             aria-hidden="true"
-                            className="mt-1 text-lagon transition-transform group-open:rotate-45"
+                            className="mt-1 text-bleu transition-transform group-open:rotate-45"
                           >
                             +
                           </span>

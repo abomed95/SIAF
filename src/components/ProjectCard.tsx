@@ -34,7 +34,7 @@ export function ProjectCard({
         <H className="text-xl font-semibold">
           <Link
             href={`/projets/${project.slug}`}
-            className="after:absolute after:inset-0 hover:text-lagon focus-visible:outline-none focus-visible:after:outline focus-visible:after:outline-3 focus-visible:after:outline-lagon"
+            className="after:absolute after:inset-0 hover:text-bleu focus-visible:outline-none focus-visible:after:outline focus-visible:after:outline-3 focus-visible:after:outline-bleu"
           >
             {name ?? <Placeholder label={t("projects.unnamed")} />}
           </Link>

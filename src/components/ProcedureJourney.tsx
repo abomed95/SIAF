@@ -73,7 +73,7 @@ export function ProcedureJourney({ journeys }: { journeys: Journey[] }) {
             aria-selected={j.id === active}
             aria-controls={`panneau-${j.id}`}
             onClick={() => setActive(j.id)}
-            className={`min-h-11 rounded-md px-4 font-medium ${j.id === active ? "bg-lagon text-white" : "hover:bg-sel-200"}`}
+            className={`min-h-11 rounded-md px-4 font-medium ${j.id === active ? "bg-bleu text-white" : "hover:bg-sel-200"}`}
           >
             {j.title}
           </button>
@@ -106,7 +106,7 @@ export function ProcedureJourney({ journeys }: { journeys: Journey[] }) {
           aria-hidden="true"
         >
           <div
-            className="h-full bg-lagon transition-[width]"
+            className="h-full bg-bleu transition-[width]"
             style={{ width: `${(doneCount / journey.steps.length) * 100}%` }}
           />
         </div>
@@ -118,12 +118,12 @@ export function ProcedureJourney({ journeys }: { journeys: Journey[] }) {
             return (
               <li
                 key={key}
-                className={`rounded-lg border bg-white ${isDone ? "border-lagon" : "border-ligne"}`}
+                className={`rounded-lg border bg-white ${isDone ? "border-bleu" : "border-ligne"}`}
               >
                 <details open={i === 0} className="group">
                   <summary className="flex cursor-pointer list-none items-start gap-4 p-5 [&::-webkit-details-marker]:hidden">
                     <span
-                      className={`grid size-10 shrink-0 place-items-center rounded-full font-display text-lg font-semibold ${isDone ? "bg-lagon text-white" : "bg-lagon-50 text-lagon"}`}
+                      className={`grid size-10 shrink-0 place-items-center rounded-full font-display text-lg font-semibold ${isDone ? "bg-bleu text-white" : "bg-bleu-50 text-bleu"}`}
                       aria-hidden="true"
                     >
                       {isDone ? "✓" : i + 1}
@@ -176,7 +176,7 @@ export function ProcedureJourney({ journeys }: { journeys: Journey[] }) {
                         type="checkbox"
                         checked={isDone}
                         onChange={() => toggle(key)}
-                        className="size-5 accent-lagon"
+                        className="size-5 accent-bleu"
                       />
                       <span>✓ {s.title}</span>
                     </label>

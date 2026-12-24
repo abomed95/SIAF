@@ -8,7 +8,7 @@ export default function NotFound() {
     <section className="relative overflow-hidden">
       <Illustration variant="salt" className="absolute inset-0 h-full w-full opacity-40" />
       <div className="conteneur relative py-24 text-center">
-        <p className="font-display text-7xl font-semibold text-lagon">404</p>
+        <p className="font-display text-7xl font-semibold text-bleu">404</p>
         <h1 className="mt-4 text-3xl font-semibold">{t("title")}</h1>
         <p className="mt-3 text-lg">{t("text")}</p>
         <ButtonLink href="/" className="mt-8">

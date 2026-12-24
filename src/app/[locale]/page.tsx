@@ -122,7 +122,7 @@ function Home() {
           aria-hidden="true"
         />
         <div className="conteneur relative pb-40 pt-14 md:pb-56 md:pt-24">
-          <p className="apparition text-sm font-semibold text-lagon">{t("home.eyebrow")}</p>
+          <p className="apparition text-sm font-semibold text-bleu">{t("home.eyebrow")}</p>
           <h1
             id="hero-titre"
             className="mt-3 max-w-[18ch] text-[clamp(2.25rem,6vw,4.25rem)] font-semibold"
@@ -152,18 +152,18 @@ function Home() {
               <li key={p.href}>
                 <Link
                   href={p.href}
-                  className="group flex h-full flex-col gap-3 rounded-lg border border-ligne bg-white p-5 shadow-carte transition hover:-translate-y-0.5 hover:border-lagon motion-reduce:transform-none"
+                  className="group flex h-full flex-col gap-3 rounded-lg border border-ligne bg-white p-5 shadow-carte transition hover:-translate-y-0.5 hover:border-bleu motion-reduce:transform-none"
                 >
-                  <span className="grid size-12 place-items-center rounded-md bg-lagon-50 text-lagon">
+                  <span className="grid size-12 place-items-center rounded-md bg-bleu-50 text-bleu">
                     <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true">
                       {p.icon}
                     </svg>
                   </span>
-                  <span className="font-display text-lg font-semibold group-hover:text-lagon">
+                  <span className="font-display text-lg font-semibold group-hover:text-bleu">
                     {p.title}
                   </span>
                   <span className="text-[0.95rem] text-gris">{p.text}</span>
-                  <span className="mt-auto text-lagon">
+                  <span className="mt-auto text-bleu">
                     <Arrow />
                   </span>
                 </Link>
@@ -180,7 +180,7 @@ function Home() {
             <div key={f.value} className="flex flex-col bg-white p-5 md:p-6">
               <dt className="order-2 mt-1 text-[0.95rem] text-gris">{tl(f.label, locale)}</dt>
               <dd
-                className="font-display text-[clamp(2rem,4vw,2.75rem)] font-semibold text-lagon"
+                className="font-display text-[clamp(2rem,4vw,2.75rem)] font-semibold text-bleu"
                 dir="ltr"
               >
                 {f.value}
@@ -221,7 +221,7 @@ function Home() {
       <Section title={t("home.offersTitle")} id="offre">
         <ul className="grid gap-x-8 gap-y-6 sm:grid-cols-2 lg:grid-cols-3">
           {offers.map((o) => (
-            <li key={o.key} className="border-t-2 border-lagon pt-4">
+            <li key={o.key} className="border-t-2 border-bleu pt-4">
               <h3 className="text-lg font-semibold">{tl(o.title, locale)}</h3>
               <p className="mt-1 text-gris">{tl(o.text, locale)}</p>
             </li>
@@ -236,7 +236,7 @@ function Home() {
       </Section>
 
       {/* ANTI-FRAUDE */}
-      <section className="sur-sombre bg-lagon text-white" aria-labelledby="fraude-titre">
+      <section className="sur-sombre bg-bleu text-white" aria-labelledby="fraude-titre">
         <div className="conteneur flex flex-wrap items-center justify-between gap-6 py-10">
           <div className="max-w-[60ch]">
             <h2 id="fraude-titre" className="text-2xl font-semibold">

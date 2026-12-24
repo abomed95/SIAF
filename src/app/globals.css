@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 /*
- * SYSTÈME DE DESIGN SIAF — piste « Sel & Lagon »
+ * SYSTÈME DE DESIGN SIAF — bleu SIAF (couleur du logo officiel, assombrie)
  * Contrastes mesurés (WCAG 2.2) :
- *   basalte/sel 14,4:1 · lagon/sel 5,7:1 · blanc/lagon 6,3:1 · gris/sel 5,4:1
+ *   basalte/sel 14,4:1 · bleu/sel 9,8:1 · blanc/bleu 10,7:1 · bleu-clair/basalte 7,6:1 · gris/sel 5,4:1
  *   sable-encre/sel 5,8:1 · ocre/blanc 5,9:1 · sable (#B08A4A) = DÉCORATIF uniquement (2,9:1)
  */
 @theme {
@@ -13,10 +13,11 @@
   --color-basalte: #1e2428;
   --color-basalte-700: #2c3439;
   --color-gris: #5b6670;
-  --color-lagon: #0e6b70;
-  --color-lagon-800: #0a5256;
-  --color-lagon-50: #e3efef;
-  --color-lagon-clair: #7fc8c4;
+  --color-bleu: #0b3d7a;
+  --color-bleu-logo: #0a70b8;
+  --color-bleu-800: #082d5b;
+  --color-bleu-50: #e6eef7;
+  --color-bleu-clair: #8db8e8;
   --color-sable: #b08a4a;
   --color-sable-encre: #7a5a24;
   --color-ocre: #a8471f;
@@ -81,15 +82,15 @@
   }
   /* Focus visible et contrasté sur tous les éléments interactifs (WCAG 2.4.7 / 2.4.13) */
   :focus-visible {
-    outline: 3px solid var(--color-lagon);
+    outline: 3px solid var(--color-bleu);
     outline-offset: 2px;
     border-radius: 2px;
   }
   .sur-sombre :focus-visible {
-    outline-color: var(--color-lagon-clair);
+    outline-color: var(--color-bleu-clair);
   }
   ::selection {
-    background: var(--color-lagon-clair);
+    background: var(--color-bleu-clair);
     color: var(--color-basalte);
   }
 }
@@ -105,12 +106,12 @@
     margin-top: 1rem;
   }
   .lien {
-    color: var(--color-lagon);
+    color: var(--color-bleu);
     text-decoration: underline;
     text-decoration-thickness: 1px;
   }
   .lien:hover {
-    color: var(--color-lagon-800);
+    color: var(--color-bleu-800);
     text-decoration-thickness: 2px;
   }
 }

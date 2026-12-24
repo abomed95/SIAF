@@ -58,7 +58,7 @@ export function ContactForm({ projects }: { projects: { slug: string; name: stri
         ref={summaryRef}
         tabIndex={-1}
         role="status"
-        className="rounded-lg border-2 border-lagon bg-lagon-50 p-6"
+        className="rounded-lg border-2 border-bleu bg-bleu-50 p-6"
       >
         <h2 className="text-2xl font-semibold">{t("successTitle")}</h2>
         <p className="mt-2 text-lg">{t("successText", { ref: state.ref })}</p>
@@ -239,7 +239,7 @@ export function ContactForm({ projects }: { projects: { slug: string; name: stri
             type="checkbox"
             name="consent"
             required
-            className="mt-1 size-5 shrink-0 accent-lagon"
+            className="mt-1 size-5 shrink-0 accent-bleu"
             aria-invalid={!!fields.consent}
             aria-describedby={err("consent")}
           />
@@ -268,7 +268,7 @@ export function ContactForm({ projects }: { projects: { slug: string; name: stri
         <button
           type="submit"
           disabled={pending}
-          className="inline-flex min-h-12 items-center rounded-md bg-lagon px-6 font-semibold text-white hover:bg-lagon-800 disabled:opacity-60"
+          className="inline-flex min-h-12 items-center rounded-md bg-bleu px-6 font-semibold text-white hover:bg-bleu-800 disabled:opacity-60"
         >
           {pending ? t("sending") : t("submit")}
         </button>

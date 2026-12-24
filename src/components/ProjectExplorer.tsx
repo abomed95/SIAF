@@ -82,7 +82,7 @@ export function ProjectExplorer({
         {(type !== "all" || status !== "all") && (
           <button
             type="button"
-            className="min-h-11 px-1 text-lagon underline underline-offset-4"
+            className="min-h-11 px-1 text-bleu underline underline-offset-4"
             onClick={() => {
               setType("all");
               setStatus("all");

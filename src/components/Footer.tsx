@@ -15,8 +15,7 @@ export function Footer() {
     <footer role="contentinfo" className="sur-sombre bg-basalte text-sel">
       <div className="conteneur grid gap-10 py-14 md:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
         <div>
-          <Wordmark inverse />
-          <p className="mt-4 max-w-[34ch] text-sel/85">{tl(site.name, locale)}</p>
+          <Wordmark inverse alt={tl(site.name, locale)} />
           <p className="mt-2 text-sm text-sel/70">{t("footer.about")}</p>
         </div>
         <div>

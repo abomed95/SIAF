@@ -6,9 +6,9 @@ type Variant = "primaire" | "secondaire" | "discret" | "inverse";
 const base =
   "inline-flex items-center justify-center gap-2 rounded-md px-5 min-h-11 font-medium transition-colors text-[0.98rem] no-underline";
 const variants: Record<Variant, string> = {
-  primaire: "bg-lagon text-white hover:bg-lagon-800",
-  secondaire: "border-[1.5px] border-lagon text-lagon hover:bg-lagon-50",
-  discret: "text-lagon underline underline-offset-4 hover:text-lagon-800 px-0",
+  primaire: "bg-bleu text-white hover:bg-bleu-800",
+  secondaire: "border-[1.5px] border-bleu text-bleu hover:bg-bleu-50",
+  discret: "text-bleu underline underline-offset-4 hover:text-bleu-800 px-0",
   inverse: "bg-sel text-basalte hover:bg-white",
 };
 

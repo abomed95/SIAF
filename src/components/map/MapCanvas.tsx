@@ -7,7 +7,7 @@ import type { MapPoint } from "./types";
 setWorkerUrl("/vendor/maplibre-gl-worker.mjs");
 
 const COLORS: Record<string, string> = {
-  parcelles: "#0e6b70",
+  parcelles: "#0b3d7a",
   logements: "#7a5a24",
   mixte: "#1e2428",
 };
@@ -71,7 +71,7 @@ export default function MapCanvas({
       const el = document.createElement("button");
       el.type = "button";
       el.className = "siaf-marqueur";
-      el.style.cssText = `width:22px;height:22px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:${COLORS[p.type] ?? "#0e6b70"};border:3px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4);cursor:pointer;${p.approx ? "outline:2px dashed #a8471f;outline-offset:2px;" : ""}`;
+      el.style.cssText = `width:22px;height:22px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:${COLORS[p.type] ?? "#0b3d7a"};border:3px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4);cursor:pointer;${p.approx ? "outline:2px dashed #a8471f;outline-offset:2px;" : ""}`;
       el.setAttribute("aria-label", p.name);
 
       // Contenu de la bulle construit avec textContent (pas d'injection HTML).
@@ -80,7 +80,7 @@ export default function MapCanvas({
       const title = document.createElement("a");
       title.href = p.href;
       title.textContent = p.name;
-      title.style.cssText = "font-weight:600;color:#0e6b70;text-decoration:underline";
+      title.style.cssText = "font-weight:600;color:#0b3d7a;text-decoration:underline";
       const meta = document.createElement("p");
       meta.textContent = `${p.typeLabel} · ${p.statusLabel}`;
       meta.style.margin = "4px 0 0";

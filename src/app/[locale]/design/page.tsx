@@ -29,16 +29,22 @@ const colors = [
   { name: "sel", hex: "#F7F5F0", use: "Fond principal", ratio: "—" },
   { name: "basalte", hex: "#1E2428", use: "Texte, fond sombre", ratio: "14,4:1 sur sel" },
   {
-    name: "lagon",
-    hex: "#0E6B70",
-    use: "Couleur principale, liens, boutons",
-    ratio: "5,7:1 sur sel · blanc dessus 6,3:1",
+    name: "bleu",
+    hex: "#0B3D7A",
+    use: "Couleur principale (logo), liens, boutons",
+    ratio: "9,8:1 sur sel · blanc dessus 10,7:1",
   },
   {
-    name: "lagon-clair",
-    hex: "#7FC8C4",
+    name: "bleu-logo",
+    hex: "#0A70B8",
+    use: "Bleu d'origine du logo (usage décoratif)",
+    ratio: "5,2:1 sur blanc",
+  },
+  {
+    name: "bleu-clair",
+    hex: "#8DB8E8",
     use: "Accents sur fond sombre",
-    ratio: "8,2:1 sur basalte",
+    ratio: "7,6:1 sur basalte",
   },
   { name: "gris", hex: "#5B6670", use: "Texte secondaire", ratio: "5,4:1 sur sel" },
   {
@@ -180,31 +186,41 @@ export default async function DesignPage({ params }: Props) {
             </div>
           </div>
           <div>
-            <h3 className="mb-3 text-lg font-semibold">8. Proposition de logo (non officielle)</h3>
-            <div className="flex flex-wrap items-center gap-6">
-              {/* eslint-disable-next-line @next/next/no-img-element -- SVG statique, pas d'optimisation utile */}
-              <img
-                src="/logo/siaf-logo-proposition.svg"
-                alt="Proposition de logo SIAF"
-                width={292}
-                height={64}
-              />
-              <span className="rounded-md bg-basalte p-4">
-                {/* eslint-disable-next-line @next/next/no-img-element -- SVG statique */}
-                <img
-                  src="/logo/siaf-logo-proposition-blanc.svg"
-                  alt="Proposition de logo SIAF, version blanche"
-                  width={292}
-                  height={64}
-                />
-              </span>
-              <Wordmark />
+            <h3 className="mb-3 text-lg font-semibold">8. Logo officiel (version vectorisée)</h3>
+            <div className="grid gap-4 sm:grid-cols-3">
+              {[
+                ["/logo/siaf-logo.svg", "bg-white", "Logo SIAF, bleu foncé"],
+                ["/logo/siaf-logo-blanc.svg", "bg-bleu", "Logo SIAF, version blanche"],
+                ["/logo/siaf-logo-bleu-origine.svg", "bg-white", "Logo SIAF, bleu d'origine"],
+              ].map(([src, bg, label]) => (
+                <figure key={src} className={`rounded-lg border border-ligne p-5 ${bg}`}>
+                  {/* eslint-disable-next-line @next/next/no-img-element -- SVG statique */}
+                  <img
+                    src={src}
+                    alt={label}
+                    width={300}
+                    height={250}
+                    className="mx-auto h-auto w-full max-w-[260px]"
+                  />
+                  <figcaption
+                    className={`mt-3 text-center text-sm ${bg === "bg-bleu" ? "text-white" : "text-gris"}`}
+                  >
+                    {label}
+                  </figcaption>
+                </figure>
+              ))}
             </div>
-            <p className="mt-3 text-sm text-ocre">
-              {t("common.unofficialMark")} — à remplacer par le logo officiel de la SIAF. Fichiers
-              SVG : <code>/logo/siaf-logo-proposition.svg</code>,{" "}
-              <code>/logo/siaf-logo-proposition-blanc.svg</code>,{" "}
-              <code>/logo/siaf-symbole-proposition.svg</code>.
+            <div className="mt-4 flex flex-wrap items-center gap-6">
+              <Wordmark alt="Logo SIAF horizontal" />
+              <span className="rounded-md bg-basalte p-3">
+                <Wordmark inverse alt="Logo SIAF horizontal, version blanche" />
+              </span>
+            </div>
+            <p className="mt-3 text-sm text-gris">
+              Vectorisé à partir de l&apos;image de profil Instagram de la SIAF, à valider par la
+              SIAF. Fichiers : <code>/logo/siaf-logo.svg</code>, <code>-blanc</code>,{" "}
+              <code>-bleu-origine</code>, <code>siaf-logo-horizontal(-blanc).svg</code>,{" "}
+              <code>siaf-symbole(-blanc).svg</code>.
             </p>
           </div>
           <p className="text-sm text-gris">

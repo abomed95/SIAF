@@ -48,7 +48,7 @@ export default async function AboutPage({ params }: Props) {
         <ol className="grid gap-4 md:grid-cols-2">
           {missions.map((m, i) => (
             <li key={i} className="flex gap-4 rounded-lg border border-ligne bg-white p-5">
-              <span className="font-display text-2xl font-semibold text-lagon" aria-hidden="true">
+              <span className="font-display text-2xl font-semibold text-bleu" aria-hidden="true">
                 {i + 1}
               </span>
               <p>{tl(m, locale)}</p>
@@ -64,14 +64,14 @@ export default async function AboutPage({ params }: Props) {
       </Section>
 
       <Section title={t("about.historyTitle")} id="histoire" tone="blanc">
-        <ol className="relative grid gap-8 border-s-2 border-lagon ps-6">
+        <ol className="relative grid gap-8 border-s-2 border-bleu ps-6">
           {timeline.map((e) => (
             <li key={e.year} className="relative">
               <span
-                className="absolute -start-[33px] top-1.5 size-4 rounded-full border-4 border-white bg-lagon"
+                className="absolute -start-[33px] top-1.5 size-4 rounded-full border-4 border-white bg-bleu"
                 aria-hidden="true"
               />
-              <p className="font-display text-xl font-semibold text-lagon" dir="ltr">
+              <p className="font-display text-xl font-semibold text-bleu" dir="ltr">
                 <span className="inline-block">{e.year}</span>
               </p>
               <p className="mt-1 max-w-[60ch]">{tl(e.text, locale)}</p>

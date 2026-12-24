@@ -111,7 +111,7 @@ export default async function ProjectPage({ params }: Props) {
                   {p.equipments.map((e, i) => (
                     <li key={i} className="flex items-start gap-2">
                       <span
-                        className="mt-2 size-2 shrink-0 rounded-full bg-lagon"
+                        className="mt-2 size-2 shrink-0 rounded-full bg-bleu"
                         aria-hidden="true"
                       />
                       {tl(e, locale)}
@@ -191,7 +191,7 @@ export default async function ProjectPage({ params }: Props) {
               )}
             </div>
 
-            <div className="sur-sombre rounded-lg bg-lagon p-5 text-white">
+            <div className="sur-sombre rounded-lg bg-bleu p-5 text-white">
               <h2 className="text-xl font-semibold">{t("projects.interestTitle")}</h2>
               <p className="mt-2 text-white/90">{t("projects.interestText")}</p>
               <ButtonLink

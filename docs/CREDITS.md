@@ -19,7 +19,8 @@ Format conseillé : JPEG/PNG haute définition ; le site les convertira en AVIF/
 
 ## Logo
 
-Le logo affiché est une **proposition d'AMD Digital, non officielle** (`public/logo/*.svg`, `src/components/Wordmark.tsx`) : symbole original (maison, immeuble et tour sous le soleil) et nom « SIAF » en Readex Pro (licence OFL) converti en tracés. À remplacer par le logo officiel de la SIAF dès réception. Le logo et les photos du compte Instagram n'ont pas pu être récupérés (connexion exigée).
+**Logo officiel de la SIAF**, vectorisé par AMD Digital à partir de l'image de profil Instagram @siaf.djibouti (capture transmise le 24/12/2026) : symbole tracé automatiquement (Potrace) puis nettoyé, texte « Société Immobilière et d'Aménagement Foncier » recomposé en Roboto Condensed Bold (licence Apache 2.0) converti en tracés. Couleur principale passée en **bleu foncé `#0B3D7A`** à la demande d'AMD Digital ; une version au bleu d'origine (`#0A70B8`) est conservée (`public/logo/siaf-logo-bleu-origine.svg`).
+⚠️ Vectorisation à partir d'une image basse résolution : **à faire valider par la SIAF**, et à remplacer par le fichier vectoriel original (AI, EPS, PDF ou SVG) s'il existe. Les photos du compte Instagram restent à fournir en taille normale.
 
 ## Polices (SIL Open Font License 1.1, auto-hébergées via @fontsource)
 

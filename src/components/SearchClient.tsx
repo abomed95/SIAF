@@ -54,7 +54,7 @@ export function SearchClient({ index }: { index: SearchDoc[] }) {
         onChange={(e) => setQ(e.target.value)}
         placeholder={t("placeholder")}
         autoComplete="off"
-        className="mt-2 block min-h-12 w-full rounded-md border-2 border-ligne bg-white px-4 text-lg focus:border-lagon"
+        className="mt-2 block min-h-12 w-full rounded-md border-2 border-ligne bg-white px-4 text-lg focus:border-bleu"
       />
       <p className="mt-3 text-sm text-gris" role="status" aria-live="polite">
         {q.trim().length < 2 ? t("hint") : t("results", { count: results.length })}

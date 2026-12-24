@@ -31,8 +31,8 @@ export function Illustration({
           <stop offset="1" stopColor="#f7f5f0" />
         </linearGradient>
         <linearGradient id={`eau-${u}`} x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor="#3aa3a3" />
-          <stop offset="1" stopColor="#0e6b70" />
+          <stop offset="0" stopColor="#3d86c6" />
+          <stop offset="1" stopColor="#0b3d7a" />
         </linearGradient>
         <pattern id={`sel-${u}`} width="14" height="8" patternUnits="userSpaceOnUse">
           <path d="M0 4h7" stroke="#e6e1d6" strokeWidth="1.2" />
@@ -73,7 +73,7 @@ export function Illustration({
           <path d="M0 320 L1200 310 V520 H0Z" fill={`url(#eau-${u})`} />
           <g
             className={animated ? "derive" : undefined}
-            stroke="#7fc8c4"
+            stroke="#8db8e8"
             strokeWidth="2"
             opacity=".7"
           >

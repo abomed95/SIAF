@@ -65,12 +65,12 @@ export function ProjectMap({
 
   if (!show) {
     return (
-      <div className="grid min-h-64 place-items-center rounded-lg border border-dashed border-lagon bg-lagon-50 p-8 text-center">
+      <div className="grid min-h-64 place-items-center rounded-lg border border-dashed border-bleu bg-bleu-50 p-8 text-center">
         <div>
           <button
             type="button"
             onClick={() => setShow(true)}
-            className="inline-flex min-h-11 items-center gap-2 rounded-md bg-lagon px-5 font-medium text-white hover:bg-lagon-800"
+            className="inline-flex min-h-11 items-center gap-2 rounded-md bg-bleu px-5 font-medium text-white hover:bg-bleu-800"
           >
             {t("load")}
           </button>
@@ -93,7 +93,7 @@ export function ProjectMap({
               type="checkbox"
               checked={visible.has(ty.value)}
               onChange={() => toggle(ty.value)}
-              className="size-4 accent-lagon"
+              className="size-4 accent-bleu"
             />
             {ty.label}
           </label>

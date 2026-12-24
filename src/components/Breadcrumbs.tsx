@@ -21,7 +21,7 @@ export async function Breadcrumbs({ items, locale }: { items: Crumb[]; locale: L
                 </span>
               )}
               {c.href && i < all.length - 1 ? (
-                <Link href={c.href} className="hover:text-lagon hover:underline">
+                <Link href={c.href} className="hover:text-bleu hover:underline">
                   {c.label}
                 </Link>
               ) : (

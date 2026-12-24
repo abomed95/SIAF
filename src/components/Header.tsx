@@ -40,15 +40,15 @@ export function Header() {
       <div className="hidden border-b border-ligne bg-white md:block">
         <div className="conteneur flex min-h-10 items-center justify-end gap-5 text-sm">
           {utilityNav.map((n) => (
-            <NavLink key={n.href} href={n.href} className="hover:text-lagon">
+            <NavLink key={n.href} href={n.href} className="hover:text-bleu">
               {t(`nav.${n.key}`)}
             </NavLink>
           ))}
-          <Link href="/recherche" className="inline-flex items-center gap-1.5 hover:text-lagon">
+          <Link href="/recherche" className="inline-flex items-center gap-1.5 hover:text-bleu">
             <SearchIcon />
             {t("nav.search")}
           </Link>
-          <a href={site.loginUrl} className="hover:text-lagon" rel="noopener">
+          <a href={site.loginUrl} className="hover:text-bleu" rel="noopener">
             {t("nav.login")}
           </a>
           <LangSwitcher />
@@ -64,7 +64,7 @@ export function Header() {
           <ul className="flex items-center gap-6 text-[0.97rem] font-medium">
             {mainNav.map((n) => (
               <li key={n.href}>
-                <NavLink href={n.href} className="py-2 hover:text-lagon">
+                <NavLink href={n.href} className="py-2 hover:text-bleu">
                   {t(`nav.${n.key}`)}
                 </NavLink>
               </li>
