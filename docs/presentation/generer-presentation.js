@@ -6,13 +6,14 @@ const fa = require("react-icons/fa6");
 const { applyTheme } = require("/root/.claude/skills/synced/46866d36-d689-4331-bc72-0444137ba398_959fa55a-3d1a-4db3-b473-f7298a964c6f/pptx/scripts/apply_theme.js");
 
 const CAP = "/home/user/SIAF/docs/captures/";
+const LOGO_SRC = (process.env.LOGO_DIR || "/home/user/SIAF/docs/presentation/assets") + "/";
 const OUT = process.argv[2] || "SIAF-presentation-demo.pptx";
 
 const HEX = {
   basalte: "1E2428",
-  lagon: "0E6B70",
-  lagonClair: "7FC8C4",
-  lagon50: "E3EFEF",
+  lagon: "0B3D7A", // bleu foncé SIAF (nom de variable conservé)
+  lagonClair: "8DB8E8",
+  lagon50: "E6EEF7",
   sel: "F7F5F0",
   ocre: "A8471F",
   ocre50: "FBEEE7",
@@ -22,7 +23,7 @@ const HEX = {
 };
 
 const THEME = {
-  name: "SIAF Sel et Lagon",
+  name: "SIAF Bleu",
   headFontFace: "Calibri",
   bodyFontFace: "Calibri",
   colors: {
@@ -37,7 +38,7 @@ const THEME = {
     accent5: HEX.gris,
     accent6: "B08A4A",
     hlink: HEX.lagon,
-    folHlink: "0A5256",
+    folHlink: "082D5B",
   },
 };
 
@@ -63,10 +64,11 @@ const shadow = () => ({ type: "outer", blur: 10, offset: 3, angle: 90, color: "0
   // ---------- Mises en page ----------
   pres.defineSlideMaster({
     title: "Titre",
-    background: { color: HEX.basalte },
+    background: { color: HEX.lagon },
     objects: [
-      { placeholder: { options: { name: "title", type: "title", x: 0.8, y: 2.3, w: 11.7, h: 1.7, fontSize: 46, bold: true, color: C.background1, valign: "bottom", align: "left", margin: 0 }, text: "" } },
-      { placeholder: { options: { name: "body", type: "body", x: 0.8, y: 4.2, w: 11.7, h: 1.0, fontSize: 22, color: C.accent4, valign: "top", align: "left", margin: 0 }, text: "" } },
+      { image: { x: 0.8, y: 0.45, w: 2.3, h: 1.84, path: LOGO_SRC + "logo-blanc.png", altText: "Logo SIAF" } },
+      { placeholder: { options: { name: "title", type: "title", x: 0.8, y: 2.75, w: 11.7, h: 1.5, fontSize: 46, bold: true, color: C.background1, valign: "bottom", align: "left", margin: 0 }, text: "" } },
+      { placeholder: { options: { name: "body", type: "body", x: 0.8, y: 4.45, w: 11.7, h: 1.0, fontSize: 22, color: C.accent4, valign: "top", align: "left", margin: 0 }, text: "" } },
     ],
   });
   pres.defineSlideMaster({
@@ -75,13 +77,14 @@ const shadow = () => ({ type: "outer", blur: 10, offset: 3, angle: 90, color: "0
     margin: [0.5, 0.6, 0.6, 0.6],
     objects: [
       { placeholder: { options: { name: "title", type: "title", x: 0.6, y: 0.35, w: 12.1, h: 0.95, fontSize: 34, bold: true, color: C.text1, valign: "middle", align: "left", margin: 0 }, text: "" } },
-      { text: { text: FOOT, options: { x: 0.6, y: 7.0, w: 9, h: 0.3, fontSize: 10, color: C.accent5, margin: 0 } } },
+      { image: { x: 0.6, y: 6.97, w: 1.76, h: 0.35, path: LOGO_SRC + "logo-horizontal.png", altText: "Logo SIAF" } },
+      { text: { text: FOOT, options: { x: 2.55, y: 7.0, w: 8.5, h: 0.3, fontSize: 10, color: C.accent5, margin: 0 } } },
     ],
     slideNumber: { x: 12.2, y: 7.0, w: 0.5, h: 0.3, fontSize: 10, color: C.accent5, align: "right" },
   });
   pres.defineSlideMaster({
     title: "Section",
-    background: { color: HEX.lagon },
+    background: { color: HEX.basalte },
     objects: [
       { placeholder: { options: { name: "title", type: "title", x: 0.8, y: 2.6, w: 11.7, h: 1.3, fontSize: 44, bold: true, color: C.background1, valign: "middle", align: "left", margin: 0 }, text: "" } },
       { placeholder: { options: { name: "body", type: "body", x: 0.8, y: 3.95, w: 11.7, h: 0.8, fontSize: 20, color: C.background1, valign: "top", align: "left", margin: 0 }, text: "" } },
@@ -101,7 +104,7 @@ const shadow = () => ({ type: "outer", blur: 10, offset: 3, angle: 90, color: "0
   pres.addSection({ title: "Ouverture" });
   let s = pres.addSlide({ masterName: "Titre", sectionTitle: "Ouverture" });
   s.addText("Refonte du site web de la SIAF", { placeholder: "title" });
-  s.addText("Démonstration du nouveau site · AMD Digital · novembre 2026", { placeholder: "body" });
+  s.addText("Démonstration du nouveau site · AMD Digital · décembre 2026", { placeholder: "body" });
   s.addNotes(
     "Objet de la réunion : présenter la démonstration du nouveau site de la Société Immobilière et d'Aménagement Foncier, montrer ce qui fonctionne déjà, et obtenir les contenus officiels nécessaires à la mise en ligne.",
   );
@@ -112,7 +115,7 @@ const shadow = () => ({ type: "outer", blur: 10, offset: 3, angle: 90, color: "0
     ["17", "rubriques en ligne dans la démo"],
     ["3", "langues : français, anglais, arabe (de droite à gauche)"],
     ["99–100", "score Lighthouse mobile, sur les 4 critères"],
-    ["133", "informations « À remplir » à fournir par la SIAF"],
+    ["106", "informations « À remplir » à fournir par la SIAF"],
   ];
   stats.forEach(([v, l], i) => {
     const x = 0.6 + i * 3.08;
@@ -123,7 +126,7 @@ const shadow = () => ({ type: "outer", blur: 10, offset: 3, angle: 90, color: "0
   });
   txt(s, "Aucun fait n'est inventé : tout ce qui n'est pas sourcé est signalé comme « À remplir » sur le site.", { x: 0.6, y: 5.35, w: 12.1, h: 0.6, fontSize: 18, italic: true, color: C.text2 });
   s.addNotes(
-    "Quatre chiffres à retenir. Le site existe et fonctionne : 17 rubriques, 3 langues, des scores de qualité au maximum. Ce qui manque, ce sont 133 informations que seule la SIAF peut fournir : téléphone, prix, procédures officielles, photos. Règle du projet : aucune information inventée.",
+    "Quatre chiffres à retenir. Le site existe et fonctionne : 17 rubriques, 3 langues, des scores de qualité au maximum. Ce qui manque, ce sont 106 informations que seule la SIAF peut fournir : téléphone, prix, procédures officielles, photos. Règle du projet : aucune information inventée.",
   );
 
   // ---------- 3. Constat ----------
@@ -243,13 +246,13 @@ const shadow = () => ({ type: "outer", blur: 10, offset: 3, angle: 90, color: "0
 
   // ---------- 9. Fiche projet + À remplir ----------
   s = content("Démonstration", "Fiches projet : ce qui manque est signalé, jamais inventé");
-  shot(s, __dirname + "/nagad-crop.png", 0.6, 1.55, 7.6, 5.0, "Capture de la fiche du projet Nagad");
+  shot(s, LOGO_SRC + "nagad-crop.png", 0.6, 1.55, 7.6, 5.0, "Capture de la fiche du projet Nagad");
   s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x: 8.65, y: 1.65, w: 4.05, h: 0.75, rectRadius: 0.06, fill: { color: C.accent2, transparency: 90 }, line: { color: C.accent2, width: 1.25, dashType: "dash" }, objectName: "exemple-marqueur" });
   s.addText("[Prix — À remplir]", { isTextBox: true, x: 8.65, y: 1.65, w: 4.05, h: 0.75, fontSize: 18, bold: true, color: C.accent2, align: "center", valign: "middle", margin: 0 });
   txt(s, "Le marqueur « À remplir »", { x: 8.65, y: 2.7, w: 4.05, h: 0.4, fontSize: 17, bold: true });
   txt(s, "S'affiche automatiquement dès qu'une information manque : prix, lots disponibles, calendrier, photos, plan de masse.", { x: 8.65, y: 3.1, w: 4.05, h: 1.1, fontSize: 14, color: C.accent5 });
-  txt(s, "133", { x: 8.65, y: 4.35, w: 4.05, h: 0.8, fontSize: 48, bold: true, color: C.accent2 });
-  txt(s, "marqueurs sur 26 pages, comptés automatiquement avant la mise en ligne.", { x: 8.65, y: 5.15, w: 4.05, h: 0.8, fontSize: 14, color: C.accent5 });
+  txt(s, "106", { x: 8.65, y: 4.35, w: 4.05, h: 0.8, fontSize: 48, bold: true, color: C.accent2 });
+  txt(s, "marqueurs sur 20 pages, comptés automatiquement avant la mise en ligne.", { x: 8.65, y: 5.15, w: 4.05, h: 0.8, fontSize: 14, color: C.accent5 });
   s.addNotes(
     "La fiche Nagad montre les faits publiés en 2023 (100 ha, 1 391 parcelles, équipements prévus). Tout le reste — prix, lots disponibles, calendrier, photos — apparaît en ocre « À remplir ». Un script compte ces marqueurs : la mise en ligne officielle se fera quand il n'en restera plus.",
   );
@@ -387,7 +390,7 @@ const shadow = () => ({ type: "outer", blur: 10, offset: 3, angle: 90, color: "0
     ["Valider la démo", "Retours de la SIAF sur la structure et le design"],
     ["Collecter les contenus", "Les 6 éléments bloquants, puis le reste"],
     ["Intégrer et relire", "Contenus réels et relecture des traductions"],
-    ["Mettre en ligne", "Domaine siaf.dj et redirections depuis Odoo"],
+    ["Mettre en ligne", "Domaine siaf.dj et hébergement"],
     ["Former l'équipe", "Mise à jour du contenu en autonomie"],
   ];
   etapes.forEach(([t, d], i) => {

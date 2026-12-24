@@ -27,21 +27,23 @@
 
 ## 3. Identité visuelle
 
-Reprends la direction artistique du site, la piste « Sel & Lagon » :
+Reprends l'identité du site : **logo officiel de la SIAF** (version vectorisée) et **bleu foncé** comme couleur principale.
 
 | Rôle | Couleur | Hex |
 | --- | --- | --- |
-| Couleur dominante | Lagon | `0E6B70` |
+| Couleur dominante (logo, titres, boutons) | Bleu foncé SIAF | `0B3D7A` |
+| Bleu d'origine du logo (décoratif) | Bleu logo | `0A70B8` |
 | Texte, fonds sombres | Basalte | `1E2428` |
 | Fond clair secondaire | Sel | `F7F5F0` |
 | Accent (ce que la SIAF doit fournir, alertes) | Ocre | `A8471F` |
-| Accent clair sur fond sombre | Lagon clair | `7FC8C4` |
-| Texte secondaire | Gris | `5B6670` |
+| Accent clair sur fond sombre | Bleu clair | `8DB8E8` |
+| Gris des dalles du logo | Gris | `A7A9AC` |
 
+- **Logos** (dossier `public/logo/` du dépôt, ou PNG dans `docs/presentation/assets/`) : `siaf-logo.svg` (complet, bleu foncé), `siaf-logo-blanc.svg` (fonds sombres), `siaf-logo-horizontal.svg` (bandeau), `siaf-symbole.svg` (symbole seul). Ne pas déformer ni recolorer le logo.
 - Polices : Calibri (titres en gras, texte courant). Aligner le texte à gauche.
-- Structure « sandwich » : diapositives de titre et de conclusion sur fond basalte, contenu sur fond blanc.
-- Motif récurrent : icônes blanches dans des pastilles rondes couleur lagon.
-- Inspiration : la lumière et les paysages de Djibouti (lac Assal, golfe de Tadjourah, basalte). Sobre et premium, pas de style « start-up ».
+- Structure « sandwich » : diapositives de titre et de conclusion sur fond bleu foncé avec le logo blanc, contenu sur fond blanc avec le petit logo en pied de page.
+- Motif récurrent : icônes blanches dans des pastilles rondes bleu foncé.
+- Sobre et premium, pas de style « start-up ».
 
 ### Captures d'écran disponibles
 
