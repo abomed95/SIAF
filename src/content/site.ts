@@ -225,11 +225,8 @@ export const offers: { key: string; title: Localized; text: Localized }[] = [
   },
 ];
 
-/** Agence qui conçoit et réalise le site (coordonnées fournies par AMD Digital). */
+/** Agence qui conçoit et réalise le site. */
 export const agency = {
   name: "AMD Digital",
   url: "https://amd-digital.tech",
-  address: "Quartier 6, Djibouti-ville",
-  phone: "+253 77 69 48 12",
-  email: "abobaker.mohamed@amd-digital.tech",
 };

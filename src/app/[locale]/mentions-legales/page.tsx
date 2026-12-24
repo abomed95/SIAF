@@ -44,7 +44,12 @@ export default async function LegalPage({ params }: Props) {
     ],
     [t("legal.director"), site.legal.publicationDirector ?? <Placeholder />],
     [t("legal.host"), site.legal.host ?? <Placeholder />],
-    [t("legal.design"), `${agency.name} — ${agency.address} — ${agency.phone} — ${agency.email}`],
+    [
+      t("legal.design"),
+      <a key="amd" href={agency.url} rel="noopener" className="lien">
+        {agency.name}
+      </a>,
+    ],
   ];
   return (
     <>
