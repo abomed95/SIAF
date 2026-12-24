@@ -116,21 +116,13 @@ export function Footer() {
         <div className="conteneur flex flex-wrap justify-between gap-3 py-5 text-sm text-sel/75">
           <p>{t("footer.rights", { year })}</p>
           <p>
-            {t("footer.madeBy")} <span className="font-semibold text-sel">{agency.name}</span> ·{" "}
-            {agency.address} ·{" "}
+            {t("footer.madeBy")}{" "}
             <a
-              href={`tel:${agency.phone.replace(/\s/g, "")}`}
-              dir="ltr"
-              className="hover:text-white hover:underline"
+              href={agency.url}
+              rel="noopener"
+              className="font-semibold text-sel hover:text-white hover:underline"
             >
-              {agency.phone}
-            </a>{" "}
-            ·{" "}
-            <a
-              href={`mailto:${agency.email}`}
-              className="break-all hover:text-white hover:underline"
-            >
-              {agency.email}
+              {agency.name}
             </a>
           </p>
         </div>
