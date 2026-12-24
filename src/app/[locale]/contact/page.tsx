@@ -50,35 +50,44 @@ export default async function ContactPage({ params }: Props) {
               <h2 className="text-xl font-semibold">{t("contact.channelsTitle")}</h2>
               <dl className="mt-4 grid gap-4">
                 <div>
-                  <dt className="text-sm font-semibold text-gris">{t("contact.address")}</dt>
+                  <dt className="text-sm font-semibold text-gris">{t("contact.headOffice")}</dt>
                   <dd>
                     {c.address ? tl(c.address, locale) : <Placeholder />}
                     {c.addressToConfirm && (
-                      <p className="mt-1 text-sm text-ocre">
-                        {t("contact.addressSource")}{" "}
-                        <a
-                          href={SOURCES.siteOdoo.url}
-                          className="underline"
-                          rel="noopener noreferrer"
-                        >
-                          siaf2.odoo.com
-                        </a>
-                      </p>
+                      <span className="block text-sm text-ocre">({t("common.toConfirm")})</span>
                     )}
                   </dd>
                 </div>
                 <div>
-                  <dt className="text-sm font-semibold text-gris">{t("contact.phone")}</dt>
-                  <dd dir="ltr" className="text-start">
-                    {c.phone ? (
-                      <a href={`tel:${c.phone.replace(/\s/g, "")}`} className="lien">
-                        {c.phone}
+                  <dt className="text-sm font-semibold text-gris">
+                    {t("contact.commercialOffice")}
+                  </dt>
+                  <dd>
+                    {c.commercialAddress ? tl(c.commercialAddress, locale) : <Placeholder />}
+                    <span className="block text-sm text-ocre">
+                      {t("contact.addressSource")}{" "}
+                      <a
+                        href={SOURCES.siteOdoo.url}
+                        className="underline"
+                        rel="noopener noreferrer"
+                      >
+                        siaf2.odoo.com
                       </a>
-                    ) : (
-                      <Placeholder />
-                    )}
+                    </span>
                   </dd>
                 </div>
+                {c.phones.map((group) => (
+                  <div key={group.label.fr}>
+                    <dt className="text-sm font-semibold text-gris">{tl(group.label, locale)}</dt>
+                    <dd dir="ltr" className="flex flex-wrap gap-x-4 text-start">
+                      {group.numbers.map((n) => (
+                        <a key={n} href={`tel:${n.replace(/\s/g, "")}`} className="lien">
+                          {n}
+                        </a>
+                      ))}
+                    </dd>
+                  </div>
+                ))}
                 <div>
                   <dt className="text-sm font-semibold text-gris">{t("contact.whatsapp")}</dt>
                   <dd dir="ltr" className="text-start">
@@ -115,6 +124,9 @@ export default async function ContactPage({ params }: Props) {
                   </dd>
                 </div>
               </dl>
+              {c.phoneToConfirm && (
+                <p className="mt-4 text-sm text-ocre">{t("contact.phonesToConfirm")}</p>
+              )}
             </div>
             <div>
               <h2 className="text-xl font-semibold">{t("contact.accessTitle")}</h2>

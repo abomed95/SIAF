@@ -16,6 +16,34 @@ export const news: NewsItem[] = [
     body: null,
   },
   {
+    slug: "extension-de-nagad-2024",
+    date: "2024-07-10",
+    category: "institutionnel",
+    title: L(
+      "Près de 40 hectares attribués à la SIAF pour l'extension de Nagad",
+      "Nearly 40 hectares allocated to SIAF for the Nagad extension",
+      "قرابة 40 هكتارًا مخصصة لـSIAF لتوسعة نقد",
+    ),
+    excerpt: L(
+      "Par l'arrêté n°2024-085/PR/MB, l'État attribue à la SIAF deux terrains de 17,04 ha et 22,48 ha dans la zone d'extension du lotissement de Nagad, destinés à des parcelles viabilisées et à des logements.",
+      "Under Order No. 2024-085/PR/MB, the State allocates SIAF two sites of 17.04 ha and 22.48 ha in the Nagad extension zone, for serviced plots and housing.",
+      "بموجب القرار رقم 2024-085/PR/MB، تخصص الدولة لـSIAF قطعتين أرضيتين بمساحة 17,04 و22,48 هكتارًا في منطقة توسعة تجزئة نقد، مخصصتين لقطع مهيأة ومساكن.",
+    ),
+    body: [
+      L(
+        "L'arrêté, daté du 10 juillet 2024 et publié au Journal officiel, attribue à la SIAF, à titre onéreux, deux parcelles d'une superficie totale d'environ 39,52 hectares dans la zone d'extension du lotissement de Nagad. Ces terrains sont destinés à l'implantation de parcelles viabilisées et de logements.",
+        "The order, dated 10 July 2024 and published in the Official Journal, allocates to SIAF, for a fee, two plots totalling about 39.52 hectares in the Nagad extension zone. The land is intended for serviced plots and housing.",
+        "يخصص القرار المؤرخ في 10 يوليو 2024 والمنشور في الجريدة الرسمية لـSIAF، بمقابل، قطعتين أرضيتين بمساحة إجمالية تبلغ نحو 39,52 هكتارًا في منطقة توسعة تجزئة نقد، مخصصتين لإقامة قطع مهيأة ومساكن.",
+      ),
+      L(
+        "La SIAF est chargée de réaliser l'ensemble des voiries et réseaux divers, ainsi que le remblai de cette zone d'extension.",
+        "SIAF is responsible for building all roads and utility networks, as well as the backfill of the extension zone.",
+        "وتتولى SIAF إنجاز جميع الطرق والشبكات المختلفة، وكذا ردم منطقة التوسعة هذه.",
+      ),
+    ],
+    source: SOURCES.arrete2024,
+  },
+  {
     slug: "la-siaf-66-ans-au-service-de-l-habitat",
     date: "2023-05-11",
     category: "presse",

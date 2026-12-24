@@ -33,6 +33,21 @@ export const documents: DocumentItem[] = [
     external: true,
   },
   {
+    id: "arrete-2024-nagad",
+    category: "texte-officiel",
+    title: L(
+      "Arrêté portant attribution de deux parcelles à la SIAF (extension de Nagad)",
+      "Order allocating two plots to SIAF (Nagad extension)",
+      "قرار يقضي بتخصيص قطعتين أرضيتين لـSIAF (توسعة نقد)",
+    ),
+    ref: "Arrêté n°2024-085/PR/MB",
+    date: "2024-07-10",
+    url: "https://www.journalofficiel.dj/texte-juridique/arrete-n2024-085-pr-mb-portant-affectation-dune-parcelle-sise-a-nagad/",
+    format: "HTML",
+    size: null,
+    external: true,
+  },
+  {
     id: "budget-2025",
     category: "budget",
     title: L(

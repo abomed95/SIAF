@@ -180,16 +180,32 @@ export default async function DesignPage({ params }: Props) {
             </div>
           </div>
           <div>
-            <h3 className="mb-3 text-lg font-semibold">8. Wordmark provisoire</h3>
+            <h3 className="mb-3 text-lg font-semibold">8. Proposition de logo (non officielle)</h3>
             <div className="flex flex-wrap items-center gap-6">
-              <Wordmark />
-              <span className="rounded-md bg-basalte p-3 text-sel">
-                <Wordmark inverse />
+              {/* eslint-disable-next-line @next/next/no-img-element -- SVG statique, pas d'optimisation utile */}
+              <img
+                src="/logo/siaf-logo-proposition.svg"
+                alt="Proposition de logo SIAF"
+                width={292}
+                height={64}
+              />
+              <span className="rounded-md bg-basalte p-4">
+                {/* eslint-disable-next-line @next/next/no-img-element -- SVG statique */}
+                <img
+                  src="/logo/siaf-logo-proposition-blanc.svg"
+                  alt="Proposition de logo SIAF, version blanche"
+                  width={292}
+                  height={64}
+                />
               </span>
-              <p className="text-sm text-ocre">
-                {t("common.unofficialMark")} — à remplacer par le logo officiel de la SIAF.
-              </p>
+              <Wordmark />
             </div>
+            <p className="mt-3 text-sm text-ocre">
+              {t("common.unofficialMark")} — à remplacer par le logo officiel de la SIAF. Fichiers
+              SVG : <code>/logo/siaf-logo-proposition.svg</code>,{" "}
+              <code>/logo/siaf-logo-proposition-blanc.svg</code>,{" "}
+              <code>/logo/siaf-symbole-proposition.svg</code>.
+            </p>
           </div>
           <p className="text-sm text-gris">
             Autres composants : en-tête, pied de page, fil d&apos;Ariane, carte d&apos;actualité,

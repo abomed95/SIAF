@@ -247,7 +247,10 @@
     "whatsapp": "WhatsApp",
     "accessTitle": "Getting here",
     "addressSource": "Address taken from the current website, to be confirmed.",
-    "demoNote": "Demo mode: requests are not forwarded until the CRM is configured."
+    "demoNote": "Demo mode: requests are not forwarded until the CRM is configured.",
+    "headOffice": "Head office",
+    "commercialOffice": "Sales office",
+    "phonesToConfirm": "Numbers taken from public sources (SIAF social media, web search), to be confirmed by SIAF."
   },
   "search": {
     "title": "Search",

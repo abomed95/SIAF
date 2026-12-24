@@ -19,7 +19,7 @@ Format conseillé : JPEG/PNG haute définition ; le site les convertira en AVIF/
 
 ## Logo
 
-Le « SIAF » affiché est un **wordmark provisoire non officiel** (`src/components/Wordmark.tsx`), à remplacer par le logo officiel vectoriel.
+Le logo affiché est une **proposition d'AMD Digital, non officielle** (`public/logo/*.svg`, `src/components/Wordmark.tsx`) : symbole original (maison, immeuble et tour sous le soleil) et nom « SIAF » en Readex Pro (licence OFL) converti en tracés. À remplacer par le logo officiel de la SIAF dès réception. Le logo et les photos du compte Instagram n'ont pas pu être récupérés (connexion exigée).
 
 ## Polices (SIL Open Font License 1.1, auto-hébergées via @fontsource)
 

@@ -247,7 +247,10 @@
     "whatsapp": "WhatsApp",
     "accessTitle": "Plan d'accès",
     "addressSource": "Adresse reprise du site actuel, à confirmer.",
-    "demoNote": "Mode démonstration : les demandes ne sont pas transmises tant que le CRM n'est pas configuré."
+    "demoNote": "Mode démonstration : les demandes ne sont pas transmises tant que le CRM n'est pas configuré.",
+    "headOffice": "Siège",
+    "commercialOffice": "Service commercial / ventes",
+    "phonesToConfirm": "Numéros issus de sources publiques (réseaux sociaux de la SIAF, recherche web), à confirmer par la SIAF."
   },
   "search": {
     "title": "Rechercher",

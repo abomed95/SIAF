@@ -63,6 +63,14 @@ export const projects: Project[] = [
         label: L("Distance du centre", "Distance from centre", "المسافة عن الوسط"),
         value: L("≈ 9 km", "≈ 9 km", "≈ 9 كم"),
       },
+      {
+        label: L("Extension (2024)", "Extension (2024)", "التوسعة (2024)"),
+        value: L(
+          "≈ 39,52 ha attribués à la SIAF (arrêté n°2024-085/PR/MB)",
+          "≈ 39.52 ha allocated to SIAF (Order No. 2024-085/PR/MB)",
+          "≈ 39,52 هكتارًا مخصصة لـSIAF (القرار رقم 2024-085/PR/MB)",
+        ),
+      },
       { label: L("Prix", "Price", "السعر"), value: null },
       { label: L("Lots disponibles", "Lots available", "القطع المتاحة"), value: null },
       { label: L("Calendrier", "Timeline", "الجدول الزمني"), value: null },
@@ -94,7 +102,7 @@ export const projects: Project[] = [
     hasMasterPlan: true,
     documents: null,
     illustration: "salt",
-    sources: [SOURCES.nation2023],
+    sources: [SOURCES.nation2023, SOURCES.arrete2024],
   },
   {
     slug: "corniche-du-heron",

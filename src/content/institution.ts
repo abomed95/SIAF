@@ -158,4 +158,12 @@ export const timeline: { year: string; text: Localized }[] = [
       "تقديم مشروع نقد (100 هكتار) وكورنيش الهيرون (70 هكتارًا، قيد الدراسة) للعموم.",
     ),
   },
+  {
+    year: "2024",
+    text: L(
+      "Près de 40 ha attribués à la SIAF pour l'extension de Nagad (arrêté n°2024-085/PR/MB).",
+      "Nearly 40 ha allocated to SIAF for the Nagad extension (Order No. 2024-085/PR/MB).",
+      "تخصيص قرابة 40 هكتارًا لـSIAF لتوسعة نقد (القرار رقم 2024-085/PR/MB).",
+    ),
+  },
 ];

@@ -17,6 +17,17 @@ export const SOURCES = {
     url: "https://www.lanation.dj/politique-du-logement-la-location-vente-immobiliere-une-aubaine-pour-devenir-proprietaire/",
     date: "2022-08-25",
   },
+  arrete2024: {
+    label:
+      "Arrêté n°2024-085/PR/MB du 10 juillet 2024 (extension de Nagad) — Journal officiel de Djibouti",
+    url: "https://www.journalofficiel.dj/texte-juridique/arrete-n2024-085-pr-mb-portant-affectation-dune-parcelle-sise-a-nagad/",
+    date: "2024-07-10",
+  },
+  facebook: {
+    label: "Page Facebook de la SIAF (via recherche web)",
+    url: "https://www.facebook.com/p/Soci%C3%A9t%C3%A9-Immobili%C3%A8re-et-dAm%C3%A9nagement-Foncier-100088159730161/",
+    date: "2026-12-24",
+  },
   siteOdoo: {
     label: "Site actuel de la SIAF (siaf2.odoo.com)",
     url: "https://siaf2.odoo.com/contactus",
@@ -36,18 +47,41 @@ export const site = {
     "The leading public player in land development and real estate",
     "الفاعل الرئيسي في تهيئة الأراضي والترقية العقارية",
   ),
-  /** Logo officiel : non fourni. Le site affiche un wordmark textuel provisoire. */
+  /** Logo officiel : non fourni. Le site affiche une proposition de logo (public/logo/), non officielle. */
   officialLogo: null as Maybe<string>,
   contact: {
-    // Adresse reprise du site actuel (orthographe corrigée « Di » → « du »), à confirmer.
+    // Siège : Cité Einguella (page Facebook de la SIAF, via recherche web ; même adresse que
+    // l'ancienne SID dans l'annuaire de la CCD). À confirmer par la SIAF.
     address: L(
+      "Cité Einguella (en face de la Salaam Tower), Djibouti-Ville",
+      "Cité Einguella (opposite Salaam Tower), Djibouti City",
+      "حي إينغويلا (مقابل برج السلام)، مدينة جيبوتي",
+    ) as Maybe<Localized>,
+    addressToConfirm: true,
+    // Service commercial / ventes : adresse affichée sur l'ancien site (siaf2.odoo.com).
+    commercialAddress: L(
       "Plateau du Serpent, Résidence Francolin, Djibouti",
       "Plateau du Serpent, Résidence Francolin, Djibouti",
       "هضبة الثعبان (Plateau du Serpent)، إقامة فرانكولان، جيبوتي",
     ) as Maybe<Localized>,
-    addressToConfirm: true,
-    // Le site actuel affiche « + 21 35 02 29 » (indicatif incomplet) et un faux numéro +1 (650) 555-0111.
-    phone: null as Maybe<string>,
+    // Standard : +253 21 35 19 77 (page Facebook) ; +253 21 35 02 29 (Instagram et ancien site).
+    phone: "+253 21 35 19 77" as Maybe<string>,
+    phones: [
+      {
+        label: L("Standard et secrétariat", "Switchboard", "المقسم والسكرتارية"),
+        numbers: ["+253 21 35 19 77", "+253 21 35 02 29"],
+      },
+      // Lignes mobiles : transmises par AMD Digital (résumé de recherche Google), non vérifiées.
+      {
+        label: L(
+          "Service commercial et renseignements",
+          "Sales and information",
+          "المصلحة التجارية والاستعلامات",
+        ),
+        numbers: ["+253 77 45 25 73", "+253 77 46 40 46"],
+      },
+    ],
+    phoneToConfirm: true,
     whatsapp: null as Maybe<string>,
     email: "siaf.communication@siaf-dj.com" as Maybe<string>,
     emailToConfirm: true,
@@ -56,6 +90,11 @@ export const site = {
     coords: null as Maybe<[number, number]>,
   },
   social: [
+    {
+      name: "Facebook",
+      handle: "SIAF Djibouti",
+      url: "https://www.facebook.com/p/Soci%C3%A9t%C3%A9-Immobili%C3%A8re-et-dAm%C3%A9nagement-Foncier-100088159730161/",
+    },
     { name: "X", handle: "@SIAF_Djibouti", url: "https://x.com/SIAF_Djibouti" },
     {
       name: "Instagram",
