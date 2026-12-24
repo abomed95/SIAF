@@ -1,7 +1,7 @@
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
-import { site } from "@/content/site";
+import { agency, site } from "@/content/site";
 import { tl } from "@/lib/i18n";
 import { mainNav, utilityNav } from "./Header";
 import { Placeholder } from "./Placeholder";
@@ -115,7 +115,24 @@ export function Footer() {
       <div className="border-t border-white/15">
         <div className="conteneur flex flex-wrap justify-between gap-3 py-5 text-sm text-sel/75">
           <p>{t("footer.rights", { year })}</p>
-          <p>{t("footer.madeBy")}</p>
+          <p>
+            {t("footer.madeBy")} <span className="font-semibold text-sel">{agency.name}</span> ·{" "}
+            {agency.address} ·{" "}
+            <a
+              href={`tel:${agency.phone.replace(/\s/g, "")}`}
+              dir="ltr"
+              className="hover:text-white hover:underline"
+            >
+              {agency.phone}
+            </a>{" "}
+            ·{" "}
+            <a
+              href={`mailto:${agency.email}`}
+              className="break-all hover:text-white hover:underline"
+            >
+              {agency.email}
+            </a>
+          </p>
         </div>
       </div>
     </footer>

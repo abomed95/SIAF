@@ -408,7 +408,13 @@ const shadow = () => ({ type: "outer", blur: 10, offset: 3, angle: 90, color: "0
   // ---------- 16. Fin ----------
   s = pres.addSlide({ masterName: "Titre", sectionTitle: "Suite" });
   s.addText("Merci — vos questions", { placeholder: "title" });
-  s.addText("Démonstration réalisée par AMD Digital · Djibouti", { placeholder: "body" });
+  s.addText(
+    [
+      { text: "AMD Digital · Quartier 6, Djibouti-ville", options: { breakLine: true } },
+      { text: "+253 77 69 48 12 · abobaker.mohamed@amd-digital.tech" },
+    ],
+    { placeholder: "body", fontSize: 18 },
+  );
   s.addNotes("Ouvrir la discussion. Proposer de montrer le site en direct sur un téléphone.");
 
   await pres.writeFile({ fileName: OUT });

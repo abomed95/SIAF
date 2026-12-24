@@ -293,8 +293,9 @@
     "explore": "Explore",
     "info": "Information",
     "rights": "© {year} SIAF. All rights reserved.",
-    "madeBy": "Demo built by AMD Digital.",
-    "design": "Design system"
+    "madeBy": "Website designed and built by",
+    "design": "Design system",
+    "agencyTitle": "Design and development"
   },
   "notFound": {
     "title": "Page not found",

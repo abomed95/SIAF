@@ -4,7 +4,7 @@ import { PageHeader } from "@/components/PageHeader";
 import { Placeholder } from "@/components/Placeholder";
 import { Section } from "@/components/Section";
 import type { Locale } from "@/i18n/routing";
-import { site } from "@/content/site";
+import { agency, site } from "@/content/site";
 import { tl } from "@/lib/i18n";
 import { pageMetadata } from "@/lib/seo";
 
@@ -44,7 +44,7 @@ export default async function LegalPage({ params }: Props) {
     ],
     [t("legal.director"), site.legal.publicationDirector ?? <Placeholder />],
     [t("legal.host"), site.legal.host ?? <Placeholder />],
-    [t("legal.design"), "AMD Digital (Djibouti)"],
+    [t("legal.design"), `${agency.name} — ${agency.address} — ${agency.phone} — ${agency.email}`],
   ];
   return (
     <>

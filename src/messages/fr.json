@@ -293,8 +293,9 @@
     "explore": "Explorer",
     "info": "Informations",
     "rights": "© {year} SIAF. Tous droits réservés.",
-    "madeBy": "Démonstration réalisée par AMD Digital.",
-    "design": "Système de design"
+    "madeBy": "Site conçu et réalisé par",
+    "design": "Système de design",
+    "agencyTitle": "Conception et réalisation"
   },
   "notFound": {
     "title": "Page introuvable",

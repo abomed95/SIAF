@@ -19,6 +19,14 @@ const OCRE = "A8471F";
 const FOND = "E6EEF7";
 const FONT = "Calibri";
 
+// Coordonnées d'AMD Digital
+const AMD = {
+  nom: "AMD Digital",
+  adresse: "Quartier 6, Djibouti-ville, République de Djibouti",
+  tel: "+253 77 69 48 12",
+  email: "abobaker.mohamed@amd-digital.tech",
+};
+
 // ---------- Chiffrage ----------
 const TJM = 55000; // FDJ HT par jour-homme
 const USD = 177.721; // parité fixe FDJ / USD
@@ -116,7 +124,8 @@ const proposition = new Document({
         table(
           [
             ["Destinataire", "Madame la Directrice Générale de la SIAF"],
-            ["Émetteur", "AMD Digital, Djibouti"],
+            ["Émetteur", `${AMD.nom} — ${AMD.adresse}`],
+            ["Contact", `${AMD.tel} · ${AMD.email}`],
             ["Référence", "AMD-SIAF-2026-01"],
             ["Date", "24 décembre 2026"],
             ["Validité de l'offre", "60 jours"],
@@ -130,7 +139,7 @@ const proposition = new Document({
     {
       properties: { page: { margin: { top: 1200, bottom: 1100, left: 1300, right: 1300 } } },
       headers: { default: new Header({ children: [new Paragraph({ alignment: AlignmentType.RIGHT, children: [t("AMD Digital · Proposition commerciale SIAF", { size: 16, color: GRIS })] })] }) },
-      footers: { default: footer("AMD Digital · AMD-SIAF-2026-01") },
+      footers: { default: footer(`${AMD.nom} · ${AMD.tel} · ${AMD.email} · AMD-SIAF-2026-01`) },
       children: [
         h1("1. En bref"),
         p([
@@ -249,9 +258,10 @@ const proposition = new Document({
         bullet("Validité de l'offre : 60 jours à compter du 24 décembre 2026."),
 
         h1("8. Contact"),
-        p([t("AMD Digital", { bold: true }), t(" — Djibouti")]),
-        p([t("Interlocuteur : ", { bold: true }), t("[À remplir]", { color: OCRE })]),
-        p([t("Téléphone : ", { bold: true }), t("[À remplir]", { color: OCRE }), t("    E-mail : ", { bold: true }), t("[À remplir]", { color: OCRE })]),
+        p([t(AMD.nom, { bold: true, color: BLEU }), t(" — Le Fondateur")]),
+        p([t("Adresse : ", { bold: true }), t(AMD.adresse)]),
+        p([t("Téléphone : ", { bold: true }), t(AMD.tel)]),
+        p([t("E-mail : ", { bold: true }), t(AMD.email)]),
         note("Document établi par AMD Digital. Les montants sont une estimation indicative, à confirmer avant signature."),
       ],
     },
@@ -276,8 +286,8 @@ const courrier = new Document({
       children: [
         left([t("AMD Digital", { bold: true, size: 28, color: BLEU })]),
         left([t("Services numériques et intelligence artificielle", { color: GRIS })]),
-        left([t("Adresse : ", { color: GRIS }), t("[À remplir]", { color: OCRE })]),
-        left([t("Téléphone : ", { color: GRIS }), t("[À remplir]", { color: OCRE }), t("  ·  E-mail : ", { color: GRIS }), t("[À remplir]", { color: OCRE })]),
+        left([t(AMD.adresse, { color: GRIS })]),
+        left([t("Tél. : ", { color: GRIS }), t(AMD.tel), t("  ·  ", { color: GRIS }), t(AMD.email)]),
         blank(), blank(),
         right("Madame la Directrice Générale", { bold: true }),
         right("Société Immobilière et d'Aménagement Foncier (SIAF)"),
